@@ -87,6 +87,7 @@ class Quiz:
         self.used_hint = False
         self.used_skip = False
         self.used_fifty = False
+        self.missed = []
 
     @property
     def current_question(self):
@@ -105,8 +106,13 @@ class Quiz:
             points = (10 + bonus + (1 if 4 <= streak < 7 else 0)) * (2 if streak >= 7 else 1)
             self.current_player.award_points(points)
             return True, points
-        self.current_player.reset_streak()
+        self.record_miss(choice, "Incorrect" if elapsed < limit else "Timed out")
         return False, 0
+
+    def record_miss(self, choice, status):
+        q = self.current_question
+        self.missed.append((self.index + 1, self.current_player.name, q.prompt, choice, q.answer, status))
+        self.current_player.reset_streak()
 
     def next_question(self):
         self.index += 1
@@ -307,7 +313,7 @@ class QuizApp:
 
     def add_option(self, parent, title, variable, options):
         self.label(parent, title, 10, self.c["muted"], self.c["panel"], True).pack(anchor="w", pady=(8, 2))
-        menu = tk.OptionMenu(parent, variable, *options)
+        menu = tk.OptionMenu(parent, variable, *options, command=self.change_theme if variable is self.theme_choice else None)
         menu.config(
             bg=self.c["button"], fg=self.c["button_text"],
             activebackground=self.c["hover"], activeforeground=self.c["text"],
@@ -315,6 +321,12 @@ class QuizApp:
         )
         menu["menu"].config(bg=self.c["panel"], fg=self.c["text"])
         menu.pack(anchor="w")
+
+    def change_theme(self, selected):
+        names = [self.name1.get(), self.name2.get()]
+        self.build_start_screen()
+        for entry, name in zip((self.name1, self.name2), names):
+            entry.insert(0, name)
 
     def build_start_screen(self):
         self.clear()
@@ -532,7 +544,7 @@ class QuizApp:
         if self.locked:
             return
         self.lock_answers()
-        self.quiz.current_player.reset_streak()
+        self.quiz.record_miss(None, "Timed out")
         self.feedback.config(
             text=f"Time's up! Answer: {self.quiz.current_question.answer}",
             fg=self.c["bad"]
@@ -577,7 +589,7 @@ class QuizApp:
             return
         self.stop_timer()
         self.lock_answers()
-        self.quiz.current_player.reset_streak()
+        self.quiz.record_miss(None, "Skipped")
         self.quiz.used_skip = True
         self.feedback.config(text="Question skipped.", fg=self.c["muted"])
         self.advance_id = self.root.after(700, self.advance)
@@ -637,6 +649,7 @@ class QuizApp:
         else:
             result = f"{ranked[0].name} wins!"
         self.label(self.root, result, 18, "#F59E0B", bold=True).pack(pady=14)
+        self.make_button(self.root, "REVIEW ANSWERS", self.show_review).pack(pady=5)
         self.make_button(self.root, "VIEW LEADERBOARD", self.show_leaderboard,
                          bg=self.c["accent"], fg="#FFFFFF").pack(pady=5)
         self.make_button(self.root, "RESTART QUIZ", self.restart_quiz).pack(pady=5)
@@ -645,6 +658,44 @@ class QuizApp:
         if achievements:
             self.root.update_idletasks()
             messagebox.showinfo("Top 3 Achievement!", "\n\n".join(achievements), parent=self.root)
+
+    def show_review(self):
+        window = tk.Toplevel(self.root)
+        window.title("Knowledge Arena | Answer Review")
+        window.geometry("780x600")
+        window.configure(bg=self.c["bg"])
+        missed = self.quiz.missed
+        self.label(window, "ANSWER REVIEW", 23, bold=True).pack(pady=(18, 5))
+        self.label(window, f"{len(missed)} missed out of {len(self.quiz.questions)} questions", 12, self.c["muted"]).pack(pady=(0, 12))
+        self.make_button(window, "BACK TO RESULTS", window.destroy).pack(side="bottom", pady=12)
+        if not missed:
+            self.label(window, "Perfect score! No missed questions.", 18, self.c["good"], bold=True).pack(pady=40)
+            return
+        body = tk.Frame(window, bg=self.c["bg"])
+        body.pack(fill="both", expand=True, padx=20)
+        canvas = tk.Canvas(body, bg=self.c["bg"], highlightthickness=0)
+        scroll = ttk.Scrollbar(body, orient="vertical", command=canvas.yview)
+        canvas.configure(yscrollcommand=scroll.set)
+        scroll.pack(side="right", fill="y")
+        canvas.pack(side="left", fill="both", expand=True)
+        content = tk.Frame(canvas, bg=self.c["bg"])
+        item = canvas.create_window((0, 0), window=content, anchor="nw")
+        content.bind("<Configure>", lambda e: canvas.configure(scrollregion=canvas.bbox("all")))
+        canvas.bind("<Configure>", lambda e: canvas.itemconfigure(item, width=e.width))
+        for number, player, prompt, choice, answer, status in missed:
+            panel = tk.Frame(content, bg=self.c["panel"], padx=16, pady=12)
+            panel.pack(fill="x", pady=5)
+            for text, color, size, bold in [
+                (f"QUESTION {number}  |  {player}  |  {status}", self.c["muted"], 10, True),
+                (prompt, self.c["text"], 13, True),
+                (f"Your answer: {choice if choice is not None else 'No answer'}", self.c["bad"], 12, False),
+                (f"Correct answer: {answer}", self.c["good"], 12, True)]:
+                label = self.label(panel, text, size, color, self.c["panel"], bold)
+                label.configure(anchor="w", justify="left", wraplength=640)
+                label.pack(fill="x", pady=3)
+        window.bind("<MouseWheel>", lambda e: canvas.yview_scroll(-1 if e.delta > 0 else 1, "units") if e.delta else None)
+        window.bind("<Button-4>", lambda e: canvas.yview_scroll(-1, "units"))
+        window.bind("<Button-5>", lambda e: canvas.yview_scroll(1, "units"))
 
     def show_leaderboard(self):
         window = tk.Toplevel(self.root)
