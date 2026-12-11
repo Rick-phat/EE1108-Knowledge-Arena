@@ -1,0 +1,4916 @@
+[
+  {
+    "prompt": "What does OOP stand for?",
+    "choices": [
+      "Original Operating Protocol",
+      "Object-Oriented Programming",
+      "Open Object Process",
+      "Online Operating Program"
+    ],
+    "answer": "Object-Oriented Programming",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "It is a programming style organized around objects."
+  },
+  {
+    "prompt": "Which keyword is used to define a class in Python?",
+    "choices": [
+      "def",
+      "object",
+      "make",
+      "class"
+    ],
+    "answer": "class",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "It is also the name of the structure being created."
+  },
+  {
+    "prompt": "What is an object?",
+    "choices": [
+      "An instance of a class",
+      "A loop condition",
+      "A file extension",
+      "A Python comment"
+    ],
+    "answer": "An instance of a class",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "A class is a blueprint; this is created from it."
+  },
+  {
+    "prompt": "Which method usually initializes a Python object?",
+    "choices": [
+      "__init__",
+      "__main__",
+      "__newclass__",
+      "__start__"
+    ],
+    "answer": "__init__",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "It has two underscores on each side of init."
+  },
+  {
+    "prompt": "What is encapsulation?",
+    "choices": [
+      "Repeating code forever",
+      "Deleting a class",
+      "Sorting a list",
+      "Bundling data and methods together"
+    ],
+    "answer": "Bundling data and methods together",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "Think about keeping related data and behavior in one class."
+  },
+  {
+    "prompt": "Which Python collection stores key-value pairs?",
+    "choices": [
+      "Dictionary",
+      "Tuple",
+      "String",
+      "Set only"
+    ],
+    "answer": "Dictionary",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "It maps keys to values."
+  },
+  {
+    "prompt": "What does a CPU primarily do?",
+    "choices": [
+      "Displays images only",
+      "Stores files permanently",
+      "Executes instructions",
+      "Connects to Wi-Fi only"
+    ],
+    "answer": "Executes instructions",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "It is often called the computer's processor."
+  },
+  {
+    "prompt": "Which component temporarily stores data currently being used?",
+    "choices": [
+      "RAM",
+      "Power supply",
+      "Keyboard",
+      "SSD"
+    ],
+    "answer": "RAM",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "It is volatile memory."
+  },
+  {
+    "prompt": "What is inheritance in OOP?",
+    "choices": [
+      "A way to print text",
+      "A class receiving features from another class",
+      "A loop inside a loop",
+      "A variable changing type"
+    ],
+    "answer": "A class receiving features from another class",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "One class can build on another class."
+  },
+  {
+    "prompt": "Which data type represents True or False?",
+    "choices": [
+      "String",
+      "Float",
+      "Integer",
+      "Boolean"
+    ],
+    "answer": "Boolean",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "It is named after a mathematician."
+  },
+  {
+    "prompt": "What does an LED do?",
+    "choices": [
+      "Amplifies sound",
+      "Stores memory",
+      "Measures temperature",
+      "Emits light"
+    ],
+    "answer": "Emits light",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "The L in LED stands for light."
+  },
+  {
+    "prompt": "What is an algorithm?",
+    "choices": [
+      "A step-by-step procedure",
+      "A computer screen",
+      "A type of cable",
+      "A Python package only"
+    ],
+    "answer": "A step-by-step procedure",
+    "category": "Technology",
+    "difficulty": "Easy",
+    "hint": "It describes the steps to solve a problem."
+  },
+  {
+    "prompt": "What is polymorphism?",
+    "choices": [
+      "A variable with no value",
+      "A file containing JSON",
+      "Different objects using a shared interface in different ways",
+      "A class with no methods"
+    ],
+    "answer": "Different objects using a shared interface in different ways",
+    "category": "OOP",
+    "difficulty": "Hard",
+    "hint": "The word means many forms."
+  },
+  {
+    "prompt": "What does a resistor do in a circuit?",
+    "choices": [
+      "Measures distance",
+      "Stores program code",
+      "Creates a clock signal",
+      "Limits current"
+    ],
+    "answer": "Limits current",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "It opposes the flow of electric current."
+  },
+  {
+    "prompt": "Which statement handles exceptions in Python?",
+    "choices": [
+      "try/except",
+      "if/else only",
+      "import/from",
+      "for/in"
+    ],
+    "answer": "try/except",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "It lets a program respond to errors."
+  },
+  {
+    "prompt": "What is the purpose of a method in a class?",
+    "choices": [
+      "Replace the operating system",
+      "Store only images",
+      "Define behavior or an action",
+      "Create a folder automatically"
+    ],
+    "answer": "Define behavior or an action",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "It is a function associated with a class."
+  },
+  {
+    "prompt": "Which device converts AC power to DC power in a computer?",
+    "choices": [
+      "Mouse",
+      "Monitor",
+      "Power supply",
+      "RAM"
+    ],
+    "answer": "Power supply",
+    "category": "Computer Engineering",
+    "difficulty": "Hard",
+    "hint": "It is commonly abbreviated PSU."
+  },
+  {
+    "prompt": "What does JSON commonly store?",
+    "choices": [
+      "Electrical current",
+      "Only audio files",
+      "Screen brightness",
+      "Structured data"
+    ],
+    "answer": "Structured data",
+    "category": "Technology",
+    "difficulty": "Medium",
+    "hint": "It uses objects and arrays in a text format."
+  },
+  {
+    "prompt": "What is the result of len(list(range(3)))?",
+    "choices": [
+      "2",
+      "4",
+      "3",
+      "5"
+    ],
+    "answer": "3",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "Range starts at zero and excludes its stop."
+  },
+  {
+    "prompt": "A class Lamp has 3 separately created instances. How many Lamp objects exist?",
+    "choices": [
+      "4",
+      "3",
+      "1",
+      "2"
+    ],
+    "answer": "3",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "Each instance is a separate object."
+  },
+  {
+    "prompt": "How many bits are in 3 bytes?",
+    "choices": [
+      "32",
+      "24",
+      "12",
+      "6"
+    ],
+    "answer": "24",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "One byte contains eight bits."
+  },
+  {
+    "prompt": "A folder contains 3 files and you add 5 files. How many files are there?",
+    "choices": [
+      "8",
+      "7",
+      "3",
+      "9"
+    ],
+    "answer": "8",
+    "category": "Technology",
+    "difficulty": "Easy",
+    "hint": "Add the new files to the original count."
+  },
+  {
+    "prompt": "What is the result of len(list(range(4)))?",
+    "choices": [
+      "3",
+      "5",
+      "4",
+      "6"
+    ],
+    "answer": "4",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "Range starts at zero and excludes its stop."
+  },
+  {
+    "prompt": "A class Lamp has 4 separately created instances. How many Lamp objects exist?",
+    "choices": [
+      "5",
+      "3",
+      "1",
+      "4"
+    ],
+    "answer": "4",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "Each instance is a separate object."
+  },
+  {
+    "prompt": "How many bits are in 4 bytes?",
+    "choices": [
+      "16",
+      "40",
+      "32",
+      "8"
+    ],
+    "answer": "32",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "One byte contains eight bits."
+  },
+  {
+    "prompt": "A folder contains 4 files and you add 5 files. How many files are there?",
+    "choices": [
+      "8",
+      "4",
+      "10",
+      "9"
+    ],
+    "answer": "9",
+    "category": "Technology",
+    "difficulty": "Easy",
+    "hint": "Add the new files to the original count."
+  },
+  {
+    "prompt": "What is the result of len(list(range(5)))?",
+    "choices": [
+      "5",
+      "4",
+      "6",
+      "7"
+    ],
+    "answer": "5",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "Range starts at zero and excludes its stop."
+  },
+  {
+    "prompt": "A class Lamp has 5 separately created instances. How many Lamp objects exist?",
+    "choices": [
+      "5",
+      "6",
+      "1",
+      "4"
+    ],
+    "answer": "5",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "Each instance is a separate object."
+  },
+  {
+    "prompt": "How many bits are in 5 bytes?",
+    "choices": [
+      "48",
+      "40",
+      "10",
+      "20"
+    ],
+    "answer": "40",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "One byte contains eight bits."
+  },
+  {
+    "prompt": "A folder contains 5 files and you add 5 files. How many files are there?",
+    "choices": [
+      "11",
+      "9",
+      "5",
+      "10"
+    ],
+    "answer": "10",
+    "category": "Technology",
+    "difficulty": "Easy",
+    "hint": "Add the new files to the original count."
+  },
+  {
+    "prompt": "What is the result of len(list(range(6)))?",
+    "choices": [
+      "8",
+      "6",
+      "7",
+      "5"
+    ],
+    "answer": "6",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "Range starts at zero and excludes its stop."
+  },
+  {
+    "prompt": "A class Lamp has 6 separately created instances. How many Lamp objects exist?",
+    "choices": [
+      "5",
+      "7",
+      "1",
+      "6"
+    ],
+    "answer": "6",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "Each instance is a separate object."
+  },
+  {
+    "prompt": "How many bits are in 6 bytes?",
+    "choices": [
+      "24",
+      "12",
+      "56",
+      "48"
+    ],
+    "answer": "48",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "One byte contains eight bits."
+  },
+  {
+    "prompt": "A folder contains 6 files and you add 5 files. How many files are there?",
+    "choices": [
+      "11",
+      "10",
+      "12",
+      "6"
+    ],
+    "answer": "11",
+    "category": "Technology",
+    "difficulty": "Easy",
+    "hint": "Add the new files to the original count."
+  },
+  {
+    "prompt": "What is the result of len(list(range(7)))?",
+    "choices": [
+      "8",
+      "9",
+      "7",
+      "6"
+    ],
+    "answer": "7",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "Range starts at zero and excludes its stop."
+  },
+  {
+    "prompt": "A class Lamp has 7 separately created instances. How many Lamp objects exist?",
+    "choices": [
+      "7",
+      "6",
+      "8",
+      "1"
+    ],
+    "answer": "7",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "Each instance is a separate object."
+  },
+  {
+    "prompt": "How many bits are in 7 bytes?",
+    "choices": [
+      "14",
+      "64",
+      "28",
+      "56"
+    ],
+    "answer": "56",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "One byte contains eight bits."
+  },
+  {
+    "prompt": "A folder contains 7 files and you add 5 files. How many files are there?",
+    "choices": [
+      "12",
+      "11",
+      "7",
+      "13"
+    ],
+    "answer": "12",
+    "category": "Technology",
+    "difficulty": "Easy",
+    "hint": "Add the new files to the original count."
+  },
+  {
+    "prompt": "What is the result of len(list(range(8)))?",
+    "choices": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "answer": "8",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "Range starts at zero and excludes its stop."
+  },
+  {
+    "prompt": "A class Lamp has 8 separately created instances. How many Lamp objects exist?",
+    "choices": [
+      "8",
+      "7",
+      "9",
+      "1"
+    ],
+    "answer": "8",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "Each instance is a separate object."
+  },
+  {
+    "prompt": "How many bits are in 8 bytes?",
+    "choices": [
+      "32",
+      "64",
+      "16",
+      "72"
+    ],
+    "answer": "64",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "One byte contains eight bits."
+  },
+  {
+    "prompt": "A folder contains 8 files and you add 5 files. How many files are there?",
+    "choices": [
+      "14",
+      "13",
+      "8",
+      "12"
+    ],
+    "answer": "13",
+    "category": "Technology",
+    "difficulty": "Easy",
+    "hint": "Add the new files to the original count."
+  },
+  {
+    "prompt": "What is the result of len(list(range(9)))?",
+    "choices": [
+      "8",
+      "10",
+      "9",
+      "11"
+    ],
+    "answer": "9",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "Range starts at zero and excludes its stop."
+  },
+  {
+    "prompt": "A class Lamp has 9 separately created instances. How many Lamp objects exist?",
+    "choices": [
+      "9",
+      "10",
+      "8",
+      "1"
+    ],
+    "answer": "9",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "Each instance is a separate object."
+  },
+  {
+    "prompt": "How many bits are in 9 bytes?",
+    "choices": [
+      "18",
+      "80",
+      "72",
+      "36"
+    ],
+    "answer": "72",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "One byte contains eight bits."
+  },
+  {
+    "prompt": "A folder contains 9 files and you add 5 files. How many files are there?",
+    "choices": [
+      "13",
+      "14",
+      "9",
+      "15"
+    ],
+    "answer": "14",
+    "category": "Technology",
+    "difficulty": "Easy",
+    "hint": "Add the new files to the original count."
+  },
+  {
+    "prompt": "What is the result of len(list(range(10)))?",
+    "choices": [
+      "10",
+      "12",
+      "11",
+      "9"
+    ],
+    "answer": "10",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "Range starts at zero and excludes its stop."
+  },
+  {
+    "prompt": "A class Lamp has 10 separately created instances. How many Lamp objects exist?",
+    "choices": [
+      "9",
+      "11",
+      "10",
+      "1"
+    ],
+    "answer": "10",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "Each instance is a separate object."
+  },
+  {
+    "prompt": "How many bits are in 10 bytes?",
+    "choices": [
+      "88",
+      "20",
+      "40",
+      "80"
+    ],
+    "answer": "80",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "One byte contains eight bits."
+  },
+  {
+    "prompt": "A folder contains 10 files and you add 5 files. How many files are there?",
+    "choices": [
+      "14",
+      "15",
+      "16",
+      "10"
+    ],
+    "answer": "15",
+    "category": "Technology",
+    "difficulty": "Easy",
+    "hint": "Add the new files to the original count."
+  },
+  {
+    "prompt": "What is the result of len(list(range(11)))?",
+    "choices": [
+      "10",
+      "13",
+      "11",
+      "12"
+    ],
+    "answer": "11",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "Range starts at zero and excludes its stop."
+  },
+  {
+    "prompt": "A class Lamp has 11 separately created instances. How many Lamp objects exist?",
+    "choices": [
+      "12",
+      "1",
+      "10",
+      "11"
+    ],
+    "answer": "11",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "Each instance is a separate object."
+  },
+  {
+    "prompt": "How many bits are in 11 bytes?",
+    "choices": [
+      "44",
+      "96",
+      "88",
+      "22"
+    ],
+    "answer": "88",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "One byte contains eight bits."
+  },
+  {
+    "prompt": "A folder contains 11 files and you add 5 files. How many files are there?",
+    "choices": [
+      "11",
+      "15",
+      "17",
+      "16"
+    ],
+    "answer": "16",
+    "category": "Technology",
+    "difficulty": "Easy",
+    "hint": "Add the new files to the original count."
+  },
+  {
+    "prompt": "What is the result of len(list(range(12)))?",
+    "choices": [
+      "12",
+      "11",
+      "14",
+      "13"
+    ],
+    "answer": "12",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "Range starts at zero and excludes its stop."
+  },
+  {
+    "prompt": "A class Lamp has 12 separately created instances. How many Lamp objects exist?",
+    "choices": [
+      "12",
+      "1",
+      "13",
+      "11"
+    ],
+    "answer": "12",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "Each instance is a separate object."
+  },
+  {
+    "prompt": "How many bits are in 12 bytes?",
+    "choices": [
+      "96",
+      "48",
+      "24",
+      "104"
+    ],
+    "answer": "96",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "One byte contains eight bits."
+  },
+  {
+    "prompt": "A folder contains 12 files and you add 5 files. How many files are there?",
+    "choices": [
+      "18",
+      "12",
+      "17",
+      "16"
+    ],
+    "answer": "17",
+    "category": "Technology",
+    "difficulty": "Easy",
+    "hint": "Add the new files to the original count."
+  },
+  {
+    "prompt": "What is the result of len(list(range(13)))?",
+    "choices": [
+      "14",
+      "13",
+      "15",
+      "12"
+    ],
+    "answer": "13",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "Range starts at zero and excludes its stop."
+  },
+  {
+    "prompt": "A class Lamp has 13 separately created instances. How many Lamp objects exist?",
+    "choices": [
+      "1",
+      "14",
+      "12",
+      "13"
+    ],
+    "answer": "13",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "Each instance is a separate object."
+  },
+  {
+    "prompt": "How many bits are in 13 bytes?",
+    "choices": [
+      "52",
+      "112",
+      "26",
+      "104"
+    ],
+    "answer": "104",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "One byte contains eight bits."
+  },
+  {
+    "prompt": "A folder contains 13 files and you add 5 files. How many files are there?",
+    "choices": [
+      "18",
+      "17",
+      "13",
+      "19"
+    ],
+    "answer": "18",
+    "category": "Technology",
+    "difficulty": "Easy",
+    "hint": "Add the new files to the original count."
+  },
+  {
+    "prompt": "What is the result of len(list(range(14)))?",
+    "choices": [
+      "13",
+      "16",
+      "15",
+      "14"
+    ],
+    "answer": "14",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "Range starts at zero and excludes its stop."
+  },
+  {
+    "prompt": "A class Lamp has 14 separately created instances. How many Lamp objects exist?",
+    "choices": [
+      "14",
+      "15",
+      "1",
+      "13"
+    ],
+    "answer": "14",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "Each instance is a separate object."
+  },
+  {
+    "prompt": "How many bits are in 14 bytes?",
+    "choices": [
+      "56",
+      "112",
+      "120",
+      "28"
+    ],
+    "answer": "112",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "One byte contains eight bits."
+  },
+  {
+    "prompt": "A folder contains 14 files and you add 5 files. How many files are there?",
+    "choices": [
+      "20",
+      "18",
+      "14",
+      "19"
+    ],
+    "answer": "19",
+    "category": "Technology",
+    "difficulty": "Easy",
+    "hint": "Add the new files to the original count."
+  },
+  {
+    "prompt": "What is the result of len(list(range(15)))?",
+    "choices": [
+      "14",
+      "17",
+      "15",
+      "16"
+    ],
+    "answer": "15",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "Range starts at zero and excludes its stop."
+  },
+  {
+    "prompt": "A class Lamp has 15 separately created instances. How many Lamp objects exist?",
+    "choices": [
+      "15",
+      "14",
+      "16",
+      "1"
+    ],
+    "answer": "15",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "Each instance is a separate object."
+  },
+  {
+    "prompt": "How many bits are in 15 bytes?",
+    "choices": [
+      "30",
+      "128",
+      "120",
+      "60"
+    ],
+    "answer": "120",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "One byte contains eight bits."
+  },
+  {
+    "prompt": "A folder contains 15 files and you add 5 files. How many files are there?",
+    "choices": [
+      "20",
+      "15",
+      "21",
+      "19"
+    ],
+    "answer": "20",
+    "category": "Technology",
+    "difficulty": "Easy",
+    "hint": "Add the new files to the original count."
+  },
+  {
+    "prompt": "What is the result of len(list(range(16)))?",
+    "choices": [
+      "18",
+      "16",
+      "15",
+      "17"
+    ],
+    "answer": "16",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "Range starts at zero and excludes its stop."
+  },
+  {
+    "prompt": "A class Lamp has 16 separately created instances. How many Lamp objects exist?",
+    "choices": [
+      "17",
+      "15",
+      "1",
+      "16"
+    ],
+    "answer": "16",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "Each instance is a separate object."
+  },
+  {
+    "prompt": "How many bits are in 16 bytes?",
+    "choices": [
+      "64",
+      "32",
+      "136",
+      "128"
+    ],
+    "answer": "128",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "One byte contains eight bits."
+  },
+  {
+    "prompt": "A folder contains 16 files and you add 5 files. How many files are there?",
+    "choices": [
+      "20",
+      "16",
+      "22",
+      "21"
+    ],
+    "answer": "21",
+    "category": "Technology",
+    "difficulty": "Easy",
+    "hint": "Add the new files to the original count."
+  },
+  {
+    "prompt": "What is the result of len(list(range(17)))?",
+    "choices": [
+      "19",
+      "18",
+      "17",
+      "16"
+    ],
+    "answer": "17",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "Range starts at zero and excludes its stop."
+  },
+  {
+    "prompt": "A class Lamp has 17 separately created instances. How many Lamp objects exist?",
+    "choices": [
+      "16",
+      "17",
+      "18",
+      "1"
+    ],
+    "answer": "17",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "Each instance is a separate object."
+  },
+  {
+    "prompt": "How many bits are in 17 bytes?",
+    "choices": [
+      "144",
+      "68",
+      "136",
+      "34"
+    ],
+    "answer": "136",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "One byte contains eight bits."
+  },
+  {
+    "prompt": "A folder contains 17 files and you add 5 files. How many files are there?",
+    "choices": [
+      "22",
+      "17",
+      "21",
+      "23"
+    ],
+    "answer": "22",
+    "category": "Technology",
+    "difficulty": "Easy",
+    "hint": "Add the new files to the original count."
+  },
+  {
+    "prompt": "What is the result of len(list(range(18)))?",
+    "choices": [
+      "19",
+      "18",
+      "17",
+      "20"
+    ],
+    "answer": "18",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "Range starts at zero and excludes its stop."
+  },
+  {
+    "prompt": "A class Lamp has 18 separately created instances. How many Lamp objects exist?",
+    "choices": [
+      "17",
+      "1",
+      "18",
+      "19"
+    ],
+    "answer": "18",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "Each instance is a separate object."
+  },
+  {
+    "prompt": "How many bits are in 18 bytes?",
+    "choices": [
+      "36",
+      "144",
+      "72",
+      "152"
+    ],
+    "answer": "144",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "One byte contains eight bits."
+  },
+  {
+    "prompt": "A folder contains 18 files and you add 5 files. How many files are there?",
+    "choices": [
+      "23",
+      "24",
+      "18",
+      "22"
+    ],
+    "answer": "23",
+    "category": "Technology",
+    "difficulty": "Easy",
+    "hint": "Add the new files to the original count."
+  },
+  {
+    "prompt": "What is the result of len(list(range(19)))?",
+    "choices": [
+      "20",
+      "19",
+      "21",
+      "18"
+    ],
+    "answer": "19",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "Range starts at zero and excludes its stop."
+  },
+  {
+    "prompt": "A class Lamp has 19 separately created instances. How many Lamp objects exist?",
+    "choices": [
+      "20",
+      "19",
+      "1",
+      "18"
+    ],
+    "answer": "19",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "Each instance is a separate object."
+  },
+  {
+    "prompt": "How many bits are in 19 bytes?",
+    "choices": [
+      "38",
+      "152",
+      "160",
+      "76"
+    ],
+    "answer": "152",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "One byte contains eight bits."
+  },
+  {
+    "prompt": "A folder contains 19 files and you add 5 files. How many files are there?",
+    "choices": [
+      "25",
+      "23",
+      "19",
+      "24"
+    ],
+    "answer": "24",
+    "category": "Technology",
+    "difficulty": "Easy",
+    "hint": "Add the new files to the original count."
+  },
+  {
+    "prompt": "What is the result of len(list(range(20)))?",
+    "choices": [
+      "20",
+      "19",
+      "21",
+      "22"
+    ],
+    "answer": "20",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "Range starts at zero and excludes its stop."
+  },
+  {
+    "prompt": "A class Lamp has 20 separately created instances. How many Lamp objects exist?",
+    "choices": [
+      "21",
+      "19",
+      "20",
+      "1"
+    ],
+    "answer": "20",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "Each instance is a separate object."
+  },
+  {
+    "prompt": "How many bits are in 20 bytes?",
+    "choices": [
+      "168",
+      "40",
+      "80",
+      "160"
+    ],
+    "answer": "160",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "One byte contains eight bits."
+  },
+  {
+    "prompt": "A folder contains 20 files and you add 5 files. How many files are there?",
+    "choices": [
+      "26",
+      "24",
+      "20",
+      "25"
+    ],
+    "answer": "25",
+    "category": "Technology",
+    "difficulty": "Easy",
+    "hint": "Add the new files to the original count."
+  },
+  {
+    "prompt": "What is the result of len(list(range(21)))?",
+    "choices": [
+      "22",
+      "23",
+      "21",
+      "20"
+    ],
+    "answer": "21",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "Range starts at zero and excludes its stop."
+  },
+  {
+    "prompt": "A class Lamp has 21 separately created instances. How many Lamp objects exist?",
+    "choices": [
+      "22",
+      "20",
+      "21",
+      "1"
+    ],
+    "answer": "21",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "Each instance is a separate object."
+  },
+  {
+    "prompt": "How many bits are in 21 bytes?",
+    "choices": [
+      "84",
+      "42",
+      "176",
+      "168"
+    ],
+    "answer": "168",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "One byte contains eight bits."
+  },
+  {
+    "prompt": "A folder contains 21 files and you add 5 files. How many files are there?",
+    "choices": [
+      "26",
+      "21",
+      "27",
+      "25"
+    ],
+    "answer": "26",
+    "category": "Technology",
+    "difficulty": "Easy",
+    "hint": "Add the new files to the original count."
+  },
+  {
+    "prompt": "What is the result of len(list(range(22)))?",
+    "choices": [
+      "24",
+      "21",
+      "23",
+      "22"
+    ],
+    "answer": "22",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "Range starts at zero and excludes its stop."
+  },
+  {
+    "prompt": "A class Lamp has 22 separately created instances. How many Lamp objects exist?",
+    "choices": [
+      "1",
+      "22",
+      "23",
+      "21"
+    ],
+    "answer": "22",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "Each instance is a separate object."
+  },
+  {
+    "prompt": "How many bits are in 22 bytes?",
+    "choices": [
+      "176",
+      "44",
+      "184",
+      "88"
+    ],
+    "answer": "176",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "One byte contains eight bits."
+  },
+  {
+    "prompt": "A folder contains 22 files and you add 5 files. How many files are there?",
+    "choices": [
+      "22",
+      "27",
+      "28",
+      "26"
+    ],
+    "answer": "27",
+    "category": "Technology",
+    "difficulty": "Easy",
+    "hint": "Add the new files to the original count."
+  },
+  {
+    "prompt": "What is the result of len(list(range(23)))?",
+    "choices": [
+      "22",
+      "24",
+      "23",
+      "25"
+    ],
+    "answer": "23",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "Range starts at zero and excludes its stop."
+  },
+  {
+    "prompt": "A class Lamp has 23 separately created instances. How many Lamp objects exist?",
+    "choices": [
+      "1",
+      "23",
+      "24",
+      "22"
+    ],
+    "answer": "23",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "Each instance is a separate object."
+  },
+  {
+    "prompt": "How many bits are in 23 bytes?",
+    "choices": [
+      "184",
+      "192",
+      "46",
+      "92"
+    ],
+    "answer": "184",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "One byte contains eight bits."
+  },
+  {
+    "prompt": "A folder contains 23 files and you add 5 files. How many files are there?",
+    "choices": [
+      "28",
+      "29",
+      "23",
+      "27"
+    ],
+    "answer": "28",
+    "category": "Technology",
+    "difficulty": "Easy",
+    "hint": "Add the new files to the original count."
+  },
+  {
+    "prompt": "What is the result of len(list(range(24)))?",
+    "choices": [
+      "23",
+      "25",
+      "26",
+      "24"
+    ],
+    "answer": "24",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "Range starts at zero and excludes its stop."
+  },
+  {
+    "prompt": "A class Lamp has 24 separately created instances. How many Lamp objects exist?",
+    "choices": [
+      "23",
+      "1",
+      "25",
+      "24"
+    ],
+    "answer": "24",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "Each instance is a separate object."
+  },
+  {
+    "prompt": "How many bits are in 24 bytes?",
+    "choices": [
+      "96",
+      "48",
+      "200",
+      "192"
+    ],
+    "answer": "192",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "One byte contains eight bits."
+  },
+  {
+    "prompt": "A folder contains 24 files and you add 5 files. How many files are there?",
+    "choices": [
+      "24",
+      "29",
+      "30",
+      "28"
+    ],
+    "answer": "29",
+    "category": "Technology",
+    "difficulty": "Easy",
+    "hint": "Add the new files to the original count."
+  },
+  {
+    "prompt": "What is the result of len(list(range(25)))?",
+    "choices": [
+      "25",
+      "24",
+      "26",
+      "27"
+    ],
+    "answer": "25",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "Range starts at zero and excludes its stop."
+  },
+  {
+    "prompt": "A class Lamp has 25 separately created instances. How many Lamp objects exist?",
+    "choices": [
+      "24",
+      "1",
+      "26",
+      "25"
+    ],
+    "answer": "25",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "Each instance is a separate object."
+  },
+  {
+    "prompt": "How many bits are in 25 bytes?",
+    "choices": [
+      "200",
+      "208",
+      "50",
+      "100"
+    ],
+    "answer": "200",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "One byte contains eight bits."
+  },
+  {
+    "prompt": "A folder contains 25 files and you add 5 files. How many files are there?",
+    "choices": [
+      "30",
+      "31",
+      "25",
+      "29"
+    ],
+    "answer": "30",
+    "category": "Technology",
+    "difficulty": "Easy",
+    "hint": "Add the new files to the original count."
+  },
+  {
+    "prompt": "What is the result of len(list(range(26)))?",
+    "choices": [
+      "27",
+      "25",
+      "28",
+      "26"
+    ],
+    "answer": "26",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "Range starts at zero and excludes its stop."
+  },
+  {
+    "prompt": "A class Lamp has 26 separately created instances. How many Lamp objects exist?",
+    "choices": [
+      "27",
+      "1",
+      "25",
+      "26"
+    ],
+    "answer": "26",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "Each instance is a separate object."
+  },
+  {
+    "prompt": "How many bits are in 26 bytes?",
+    "choices": [
+      "208",
+      "216",
+      "52",
+      "104"
+    ],
+    "answer": "208",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "One byte contains eight bits."
+  },
+  {
+    "prompt": "A folder contains 26 files and you add 5 files. How many files are there?",
+    "choices": [
+      "31",
+      "30",
+      "32",
+      "26"
+    ],
+    "answer": "31",
+    "category": "Technology",
+    "difficulty": "Easy",
+    "hint": "Add the new files to the original count."
+  },
+  {
+    "prompt": "What is the result of len(list(range(27)))?",
+    "choices": [
+      "28",
+      "27",
+      "29",
+      "26"
+    ],
+    "answer": "27",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "Range starts at zero and excludes its stop."
+  },
+  {
+    "prompt": "A class Lamp has 27 separately created instances. How many Lamp objects exist?",
+    "choices": [
+      "26",
+      "27",
+      "1",
+      "28"
+    ],
+    "answer": "27",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "Each instance is a separate object."
+  },
+  {
+    "prompt": "How many bits are in 27 bytes?",
+    "choices": [
+      "216",
+      "224",
+      "54",
+      "108"
+    ],
+    "answer": "216",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "One byte contains eight bits."
+  },
+  {
+    "prompt": "A folder contains 27 files and you add 5 files. How many files are there?",
+    "choices": [
+      "27",
+      "33",
+      "31",
+      "32"
+    ],
+    "answer": "32",
+    "category": "Technology",
+    "difficulty": "Easy",
+    "hint": "Add the new files to the original count."
+  },
+  {
+    "prompt": "What is the result of len(list(range(28)))?",
+    "choices": [
+      "28",
+      "30",
+      "27",
+      "29"
+    ],
+    "answer": "28",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "Range starts at zero and excludes its stop."
+  },
+  {
+    "prompt": "A class Lamp has 28 separately created instances. How many Lamp objects exist?",
+    "choices": [
+      "29",
+      "27",
+      "1",
+      "28"
+    ],
+    "answer": "28",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "Each instance is a separate object."
+  },
+  {
+    "prompt": "How many bits are in 28 bytes?",
+    "choices": [
+      "112",
+      "224",
+      "232",
+      "56"
+    ],
+    "answer": "224",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "One byte contains eight bits."
+  },
+  {
+    "prompt": "A folder contains 28 files and you add 5 files. How many files are there?",
+    "choices": [
+      "28",
+      "34",
+      "32",
+      "33"
+    ],
+    "answer": "33",
+    "category": "Technology",
+    "difficulty": "Easy",
+    "hint": "Add the new files to the original count."
+  },
+  {
+    "prompt": "What is the result of len(list(range(29)))?",
+    "choices": [
+      "28",
+      "31",
+      "29",
+      "30"
+    ],
+    "answer": "29",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "Range starts at zero and excludes its stop."
+  },
+  {
+    "prompt": "A class Lamp has 29 separately created instances. How many Lamp objects exist?",
+    "choices": [
+      "28",
+      "29",
+      "30",
+      "1"
+    ],
+    "answer": "29",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "Each instance is a separate object."
+  },
+  {
+    "prompt": "How many bits are in 29 bytes?",
+    "choices": [
+      "58",
+      "240",
+      "232",
+      "116"
+    ],
+    "answer": "232",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "One byte contains eight bits."
+  },
+  {
+    "prompt": "A folder contains 29 files and you add 5 files. How many files are there?",
+    "choices": [
+      "33",
+      "35",
+      "29",
+      "34"
+    ],
+    "answer": "34",
+    "category": "Technology",
+    "difficulty": "Easy",
+    "hint": "Add the new files to the original count."
+  },
+  {
+    "prompt": "What is the result of len(list(range(30)))?",
+    "choices": [
+      "31",
+      "29",
+      "32",
+      "30"
+    ],
+    "answer": "30",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "Range starts at zero and excludes its stop."
+  },
+  {
+    "prompt": "A class Lamp has 30 separately created instances. How many Lamp objects exist?",
+    "choices": [
+      "30",
+      "1",
+      "29",
+      "31"
+    ],
+    "answer": "30",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "Each instance is a separate object."
+  },
+  {
+    "prompt": "How many bits are in 30 bytes?",
+    "choices": [
+      "248",
+      "240",
+      "120",
+      "60"
+    ],
+    "answer": "240",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "One byte contains eight bits."
+  },
+  {
+    "prompt": "A folder contains 30 files and you add 5 files. How many files are there?",
+    "choices": [
+      "36",
+      "35",
+      "34",
+      "30"
+    ],
+    "answer": "35",
+    "category": "Technology",
+    "difficulty": "Easy",
+    "hint": "Add the new files to the original count."
+  },
+  {
+    "prompt": "What is the result of len(list(range(31)))?",
+    "choices": [
+      "31",
+      "30",
+      "33",
+      "32"
+    ],
+    "answer": "31",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "Range starts at zero and excludes its stop."
+  },
+  {
+    "prompt": "A class Lamp has 31 separately created instances. How many Lamp objects exist?",
+    "choices": [
+      "31",
+      "32",
+      "30",
+      "1"
+    ],
+    "answer": "31",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "Each instance is a separate object."
+  },
+  {
+    "prompt": "How many bits are in 31 bytes?",
+    "choices": [
+      "62",
+      "248",
+      "124",
+      "256"
+    ],
+    "answer": "248",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "One byte contains eight bits."
+  },
+  {
+    "prompt": "A folder contains 31 files and you add 5 files. How many files are there?",
+    "choices": [
+      "31",
+      "36",
+      "37",
+      "35"
+    ],
+    "answer": "36",
+    "category": "Technology",
+    "difficulty": "Easy",
+    "hint": "Add the new files to the original count."
+  },
+  {
+    "prompt": "What is the result of len(list(range(32)))?",
+    "choices": [
+      "32",
+      "31",
+      "34",
+      "33"
+    ],
+    "answer": "32",
+    "category": "Python",
+    "difficulty": "Easy",
+    "hint": "Range starts at zero and excludes its stop."
+  },
+  {
+    "prompt": "A class Lamp has 32 separately created instances. How many Lamp objects exist?",
+    "choices": [
+      "32",
+      "1",
+      "33",
+      "31"
+    ],
+    "answer": "32",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "hint": "Each instance is a separate object."
+  },
+  {
+    "prompt": "How many bits are in 32 bytes?",
+    "choices": [
+      "264",
+      "256",
+      "128",
+      "64"
+    ],
+    "answer": "256",
+    "category": "Computer Engineering",
+    "difficulty": "Easy",
+    "hint": "One byte contains eight bits."
+  },
+  {
+    "prompt": "A folder contains 32 files and you add 5 files. How many files are there?",
+    "choices": [
+      "32",
+      "37",
+      "36",
+      "38"
+    ],
+    "answer": "37",
+    "category": "Technology",
+    "difficulty": "Easy",
+    "hint": "Add the new files to the original count."
+  },
+  {
+    "prompt": "What does sum(range(3)) return?",
+    "choices": [
+      "4",
+      "3",
+      "2",
+      "6"
+    ],
+    "answer": "3",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "Add integers from zero through stop minus one."
+  },
+  {
+    "prompt": "A Counter instance starts at 3. Its increment method adds 2. What is its value after three calls?",
+    "choices": [
+      "11",
+      "5",
+      "6",
+      "9"
+    ],
+    "answer": "9",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "Each method call changes the instance state."
+  },
+  {
+    "prompt": "A 6 V supply is across a 2 ohm resistor. What is the current in amperes?",
+    "choices": [
+      "6",
+      "3",
+      "4",
+      "12"
+    ],
+    "answer": "3",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "Use Ohm’s law."
+  },
+  {
+    "prompt": "A link transfers 3 megabits per second for 8 seconds. How many megabits are transferred?",
+    "choices": [
+      "24",
+      "3",
+      "12",
+      "32"
+    ],
+    "answer": "24",
+    "category": "Technology",
+    "difficulty": "Medium",
+    "hint": "Multiply rate by duration."
+  },
+  {
+    "prompt": "What does sum(range(4)) return?",
+    "choices": [
+      "7",
+      "5",
+      "6",
+      "10"
+    ],
+    "answer": "6",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "Add integers from zero through stop minus one."
+  },
+  {
+    "prompt": "A Counter instance starts at 4. Its increment method adds 2. What is its value after three calls?",
+    "choices": [
+      "10",
+      "6",
+      "7",
+      "12"
+    ],
+    "answer": "10",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "Each method call changes the instance state."
+  },
+  {
+    "prompt": "A 8 V supply is across a 2 ohm resistor. What is the current in amperes?",
+    "choices": [
+      "8",
+      "5",
+      "4",
+      "16"
+    ],
+    "answer": "4",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "Use Ohm’s law."
+  },
+  {
+    "prompt": "A link transfers 4 megabits per second for 8 seconds. How many megabits are transferred?",
+    "choices": [
+      "4",
+      "40",
+      "32",
+      "16"
+    ],
+    "answer": "32",
+    "category": "Technology",
+    "difficulty": "Medium",
+    "hint": "Multiply rate by duration."
+  },
+  {
+    "prompt": "What does sum(range(5)) return?",
+    "choices": [
+      "15",
+      "11",
+      "10",
+      "9"
+    ],
+    "answer": "10",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "Add integers from zero through stop minus one."
+  },
+  {
+    "prompt": "A Counter instance starts at 5. Its increment method adds 2. What is its value after three calls?",
+    "choices": [
+      "13",
+      "7",
+      "11",
+      "8"
+    ],
+    "answer": "11",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "Each method call changes the instance state."
+  },
+  {
+    "prompt": "A 10 V supply is across a 2 ohm resistor. What is the current in amperes?",
+    "choices": [
+      "10",
+      "20",
+      "5",
+      "6"
+    ],
+    "answer": "5",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "Use Ohm’s law."
+  },
+  {
+    "prompt": "A link transfers 5 megabits per second for 8 seconds. How many megabits are transferred?",
+    "choices": [
+      "5",
+      "20",
+      "40",
+      "48"
+    ],
+    "answer": "40",
+    "category": "Technology",
+    "difficulty": "Medium",
+    "hint": "Multiply rate by duration."
+  },
+  {
+    "prompt": "What does sum(range(6)) return?",
+    "choices": [
+      "21",
+      "16",
+      "14",
+      "15"
+    ],
+    "answer": "15",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "Add integers from zero through stop minus one."
+  },
+  {
+    "prompt": "A Counter instance starts at 6. Its increment method adds 2. What is its value after three calls?",
+    "choices": [
+      "12",
+      "8",
+      "9",
+      "14"
+    ],
+    "answer": "12",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "Each method call changes the instance state."
+  },
+  {
+    "prompt": "A 12 V supply is across a 2 ohm resistor. What is the current in amperes?",
+    "choices": [
+      "24",
+      "6",
+      "7",
+      "12"
+    ],
+    "answer": "6",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "Use Ohm’s law."
+  },
+  {
+    "prompt": "A link transfers 6 megabits per second for 8 seconds. How many megabits are transferred?",
+    "choices": [
+      "6",
+      "56",
+      "48",
+      "24"
+    ],
+    "answer": "48",
+    "category": "Technology",
+    "difficulty": "Medium",
+    "hint": "Multiply rate by duration."
+  },
+  {
+    "prompt": "What does sum(range(7)) return?",
+    "choices": [
+      "20",
+      "22",
+      "28",
+      "21"
+    ],
+    "answer": "21",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "Add integers from zero through stop minus one."
+  },
+  {
+    "prompt": "A Counter instance starts at 7. Its increment method adds 2. What is its value after three calls?",
+    "choices": [
+      "10",
+      "15",
+      "13",
+      "9"
+    ],
+    "answer": "13",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "Each method call changes the instance state."
+  },
+  {
+    "prompt": "A 14 V supply is across a 2 ohm resistor. What is the current in amperes?",
+    "choices": [
+      "8",
+      "28",
+      "7",
+      "14"
+    ],
+    "answer": "7",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "Use Ohm’s law."
+  },
+  {
+    "prompt": "A link transfers 7 megabits per second for 8 seconds. How many megabits are transferred?",
+    "choices": [
+      "28",
+      "7",
+      "56",
+      "64"
+    ],
+    "answer": "56",
+    "category": "Technology",
+    "difficulty": "Medium",
+    "hint": "Multiply rate by duration."
+  },
+  {
+    "prompt": "What does sum(range(8)) return?",
+    "choices": [
+      "36",
+      "29",
+      "28",
+      "27"
+    ],
+    "answer": "28",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "Add integers from zero through stop minus one."
+  },
+  {
+    "prompt": "A Counter instance starts at 8. Its increment method adds 2. What is its value after three calls?",
+    "choices": [
+      "14",
+      "11",
+      "16",
+      "10"
+    ],
+    "answer": "14",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "Each method call changes the instance state."
+  },
+  {
+    "prompt": "A 16 V supply is across a 2 ohm resistor. What is the current in amperes?",
+    "choices": [
+      "8",
+      "32",
+      "9",
+      "16"
+    ],
+    "answer": "8",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "Use Ohm’s law."
+  },
+  {
+    "prompt": "A link transfers 8 megabits per second for 8 seconds. How many megabits are transferred?",
+    "choices": [
+      "32",
+      "72",
+      "8",
+      "64"
+    ],
+    "answer": "64",
+    "category": "Technology",
+    "difficulty": "Medium",
+    "hint": "Multiply rate by duration."
+  },
+  {
+    "prompt": "What does sum(range(9)) return?",
+    "choices": [
+      "37",
+      "35",
+      "45",
+      "36"
+    ],
+    "answer": "36",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "Add integers from zero through stop minus one."
+  },
+  {
+    "prompt": "A Counter instance starts at 9. Its increment method adds 2. What is its value after three calls?",
+    "choices": [
+      "15",
+      "17",
+      "12",
+      "11"
+    ],
+    "answer": "15",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "Each method call changes the instance state."
+  },
+  {
+    "prompt": "A 18 V supply is across a 2 ohm resistor. What is the current in amperes?",
+    "choices": [
+      "9",
+      "18",
+      "10",
+      "36"
+    ],
+    "answer": "9",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "Use Ohm’s law."
+  },
+  {
+    "prompt": "A link transfers 9 megabits per second for 8 seconds. How many megabits are transferred?",
+    "choices": [
+      "80",
+      "9",
+      "72",
+      "36"
+    ],
+    "answer": "72",
+    "category": "Technology",
+    "difficulty": "Medium",
+    "hint": "Multiply rate by duration."
+  },
+  {
+    "prompt": "What does sum(range(10)) return?",
+    "choices": [
+      "46",
+      "45",
+      "55",
+      "44"
+    ],
+    "answer": "45",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "Add integers from zero through stop minus one."
+  },
+  {
+    "prompt": "A Counter instance starts at 10. Its increment method adds 2. What is its value after three calls?",
+    "choices": [
+      "16",
+      "13",
+      "12",
+      "18"
+    ],
+    "answer": "16",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "Each method call changes the instance state."
+  },
+  {
+    "prompt": "A 20 V supply is across a 2 ohm resistor. What is the current in amperes?",
+    "choices": [
+      "10",
+      "20",
+      "11",
+      "40"
+    ],
+    "answer": "10",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "Use Ohm’s law."
+  },
+  {
+    "prompt": "A link transfers 10 megabits per second for 8 seconds. How many megabits are transferred?",
+    "choices": [
+      "10",
+      "40",
+      "80",
+      "88"
+    ],
+    "answer": "80",
+    "category": "Technology",
+    "difficulty": "Medium",
+    "hint": "Multiply rate by duration."
+  },
+  {
+    "prompt": "What does sum(range(11)) return?",
+    "choices": [
+      "56",
+      "54",
+      "66",
+      "55"
+    ],
+    "answer": "55",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "Add integers from zero through stop minus one."
+  },
+  {
+    "prompt": "A Counter instance starts at 11. Its increment method adds 2. What is its value after three calls?",
+    "choices": [
+      "17",
+      "19",
+      "13",
+      "14"
+    ],
+    "answer": "17",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "Each method call changes the instance state."
+  },
+  {
+    "prompt": "A 22 V supply is across a 2 ohm resistor. What is the current in amperes?",
+    "choices": [
+      "22",
+      "11",
+      "12",
+      "44"
+    ],
+    "answer": "11",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "Use Ohm’s law."
+  },
+  {
+    "prompt": "A link transfers 11 megabits per second for 8 seconds. How many megabits are transferred?",
+    "choices": [
+      "96",
+      "44",
+      "11",
+      "88"
+    ],
+    "answer": "88",
+    "category": "Technology",
+    "difficulty": "Medium",
+    "hint": "Multiply rate by duration."
+  },
+  {
+    "prompt": "What does sum(range(12)) return?",
+    "choices": [
+      "78",
+      "66",
+      "67",
+      "65"
+    ],
+    "answer": "66",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "Add integers from zero through stop minus one."
+  },
+  {
+    "prompt": "A Counter instance starts at 12. Its increment method adds 2. What is its value after three calls?",
+    "choices": [
+      "18",
+      "15",
+      "14",
+      "20"
+    ],
+    "answer": "18",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "Each method call changes the instance state."
+  },
+  {
+    "prompt": "A 24 V supply is across a 2 ohm resistor. What is the current in amperes?",
+    "choices": [
+      "12",
+      "48",
+      "13",
+      "24"
+    ],
+    "answer": "12",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "Use Ohm’s law."
+  },
+  {
+    "prompt": "A link transfers 12 megabits per second for 8 seconds. How many megabits are transferred?",
+    "choices": [
+      "104",
+      "48",
+      "96",
+      "12"
+    ],
+    "answer": "96",
+    "category": "Technology",
+    "difficulty": "Medium",
+    "hint": "Multiply rate by duration."
+  },
+  {
+    "prompt": "What does sum(range(13)) return?",
+    "choices": [
+      "79",
+      "77",
+      "78",
+      "91"
+    ],
+    "answer": "78",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "Add integers from zero through stop minus one."
+  },
+  {
+    "prompt": "A Counter instance starts at 13. Its increment method adds 2. What is its value after three calls?",
+    "choices": [
+      "15",
+      "19",
+      "21",
+      "16"
+    ],
+    "answer": "19",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "Each method call changes the instance state."
+  },
+  {
+    "prompt": "A 26 V supply is across a 2 ohm resistor. What is the current in amperes?",
+    "choices": [
+      "13",
+      "14",
+      "52",
+      "26"
+    ],
+    "answer": "13",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "Use Ohm’s law."
+  },
+  {
+    "prompt": "A link transfers 13 megabits per second for 8 seconds. How many megabits are transferred?",
+    "choices": [
+      "104",
+      "13",
+      "112",
+      "52"
+    ],
+    "answer": "104",
+    "category": "Technology",
+    "difficulty": "Medium",
+    "hint": "Multiply rate by duration."
+  },
+  {
+    "prompt": "What does sum(range(14)) return?",
+    "choices": [
+      "105",
+      "91",
+      "92",
+      "90"
+    ],
+    "answer": "91",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "Add integers from zero through stop minus one."
+  },
+  {
+    "prompt": "A Counter instance starts at 14. Its increment method adds 2. What is its value after three calls?",
+    "choices": [
+      "22",
+      "20",
+      "16",
+      "17"
+    ],
+    "answer": "20",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "Each method call changes the instance state."
+  },
+  {
+    "prompt": "A 28 V supply is across a 2 ohm resistor. What is the current in amperes?",
+    "choices": [
+      "15",
+      "14",
+      "56",
+      "28"
+    ],
+    "answer": "14",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "Use Ohm’s law."
+  },
+  {
+    "prompt": "A link transfers 14 megabits per second for 8 seconds. How many megabits are transferred?",
+    "choices": [
+      "14",
+      "56",
+      "112",
+      "120"
+    ],
+    "answer": "112",
+    "category": "Technology",
+    "difficulty": "Medium",
+    "hint": "Multiply rate by duration."
+  },
+  {
+    "prompt": "What does sum(range(15)) return?",
+    "choices": [
+      "104",
+      "106",
+      "105",
+      "120"
+    ],
+    "answer": "105",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "Add integers from zero through stop minus one."
+  },
+  {
+    "prompt": "A Counter instance starts at 15. Its increment method adds 2. What is its value after three calls?",
+    "choices": [
+      "21",
+      "23",
+      "17",
+      "18"
+    ],
+    "answer": "21",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "Each method call changes the instance state."
+  },
+  {
+    "prompt": "A 30 V supply is across a 2 ohm resistor. What is the current in amperes?",
+    "choices": [
+      "30",
+      "15",
+      "60",
+      "16"
+    ],
+    "answer": "15",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "Use Ohm’s law."
+  },
+  {
+    "prompt": "A link transfers 15 megabits per second for 8 seconds. How many megabits are transferred?",
+    "choices": [
+      "128",
+      "15",
+      "120",
+      "60"
+    ],
+    "answer": "120",
+    "category": "Technology",
+    "difficulty": "Medium",
+    "hint": "Multiply rate by duration."
+  },
+  {
+    "prompt": "What does sum(range(16)) return?",
+    "choices": [
+      "120",
+      "121",
+      "136",
+      "119"
+    ],
+    "answer": "120",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "Add integers from zero through stop minus one."
+  },
+  {
+    "prompt": "A Counter instance starts at 16. Its increment method adds 2. What is its value after three calls?",
+    "choices": [
+      "22",
+      "19",
+      "18",
+      "24"
+    ],
+    "answer": "22",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "Each method call changes the instance state."
+  },
+  {
+    "prompt": "A 32 V supply is across a 2 ohm resistor. What is the current in amperes?",
+    "choices": [
+      "16",
+      "32",
+      "64",
+      "17"
+    ],
+    "answer": "16",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "Use Ohm’s law."
+  },
+  {
+    "prompt": "A link transfers 16 megabits per second for 8 seconds. How many megabits are transferred?",
+    "choices": [
+      "64",
+      "128",
+      "16",
+      "136"
+    ],
+    "answer": "128",
+    "category": "Technology",
+    "difficulty": "Medium",
+    "hint": "Multiply rate by duration."
+  },
+  {
+    "prompt": "What does sum(range(17)) return?",
+    "choices": [
+      "137",
+      "136",
+      "153",
+      "135"
+    ],
+    "answer": "136",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "Add integers from zero through stop minus one."
+  },
+  {
+    "prompt": "A Counter instance starts at 17. Its increment method adds 2. What is its value after three calls?",
+    "choices": [
+      "20",
+      "23",
+      "19",
+      "25"
+    ],
+    "answer": "23",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "Each method call changes the instance state."
+  },
+  {
+    "prompt": "A 34 V supply is across a 2 ohm resistor. What is the current in amperes?",
+    "choices": [
+      "18",
+      "17",
+      "34",
+      "68"
+    ],
+    "answer": "17",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "Use Ohm’s law."
+  },
+  {
+    "prompt": "A link transfers 17 megabits per second for 8 seconds. How many megabits are transferred?",
+    "choices": [
+      "144",
+      "17",
+      "68",
+      "136"
+    ],
+    "answer": "136",
+    "category": "Technology",
+    "difficulty": "Medium",
+    "hint": "Multiply rate by duration."
+  },
+  {
+    "prompt": "What does sum(range(18)) return?",
+    "choices": [
+      "154",
+      "152",
+      "153",
+      "171"
+    ],
+    "answer": "153",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "Add integers from zero through stop minus one."
+  },
+  {
+    "prompt": "A Counter instance starts at 18. Its increment method adds 2. What is its value after three calls?",
+    "choices": [
+      "21",
+      "24",
+      "26",
+      "20"
+    ],
+    "answer": "24",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "Each method call changes the instance state."
+  },
+  {
+    "prompt": "A 36 V supply is across a 2 ohm resistor. What is the current in amperes?",
+    "choices": [
+      "36",
+      "19",
+      "18",
+      "72"
+    ],
+    "answer": "18",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "Use Ohm’s law."
+  },
+  {
+    "prompt": "A link transfers 18 megabits per second for 8 seconds. How many megabits are transferred?",
+    "choices": [
+      "72",
+      "152",
+      "144",
+      "18"
+    ],
+    "answer": "144",
+    "category": "Technology",
+    "difficulty": "Medium",
+    "hint": "Multiply rate by duration."
+  },
+  {
+    "prompt": "What does sum(range(19)) return?",
+    "choices": [
+      "172",
+      "170",
+      "190",
+      "171"
+    ],
+    "answer": "171",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "Add integers from zero through stop minus one."
+  },
+  {
+    "prompt": "A Counter instance starts at 19. Its increment method adds 2. What is its value after three calls?",
+    "choices": [
+      "27",
+      "22",
+      "21",
+      "25"
+    ],
+    "answer": "25",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "Each method call changes the instance state."
+  },
+  {
+    "prompt": "A 38 V supply is across a 2 ohm resistor. What is the current in amperes?",
+    "choices": [
+      "20",
+      "38",
+      "76",
+      "19"
+    ],
+    "answer": "19",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "Use Ohm’s law."
+  },
+  {
+    "prompt": "A link transfers 19 megabits per second for 8 seconds. How many megabits are transferred?",
+    "choices": [
+      "76",
+      "19",
+      "152",
+      "160"
+    ],
+    "answer": "152",
+    "category": "Technology",
+    "difficulty": "Medium",
+    "hint": "Multiply rate by duration."
+  },
+  {
+    "prompt": "What does sum(range(20)) return?",
+    "choices": [
+      "190",
+      "191",
+      "189",
+      "210"
+    ],
+    "answer": "190",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "Add integers from zero through stop minus one."
+  },
+  {
+    "prompt": "A Counter instance starts at 20. Its increment method adds 2. What is its value after three calls?",
+    "choices": [
+      "26",
+      "23",
+      "28",
+      "22"
+    ],
+    "answer": "26",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "Each method call changes the instance state."
+  },
+  {
+    "prompt": "A 40 V supply is across a 2 ohm resistor. What is the current in amperes?",
+    "choices": [
+      "80",
+      "40",
+      "21",
+      "20"
+    ],
+    "answer": "20",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "Use Ohm’s law."
+  },
+  {
+    "prompt": "A link transfers 20 megabits per second for 8 seconds. How many megabits are transferred?",
+    "choices": [
+      "168",
+      "80",
+      "160",
+      "20"
+    ],
+    "answer": "160",
+    "category": "Technology",
+    "difficulty": "Medium",
+    "hint": "Multiply rate by duration."
+  },
+  {
+    "prompt": "What does sum(range(21)) return?",
+    "choices": [
+      "231",
+      "210",
+      "209",
+      "211"
+    ],
+    "answer": "210",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "Add integers from zero through stop minus one."
+  },
+  {
+    "prompt": "A Counter instance starts at 21. Its increment method adds 2. What is its value after three calls?",
+    "choices": [
+      "24",
+      "27",
+      "29",
+      "23"
+    ],
+    "answer": "27",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "Each method call changes the instance state."
+  },
+  {
+    "prompt": "A 42 V supply is across a 2 ohm resistor. What is the current in amperes?",
+    "choices": [
+      "42",
+      "84",
+      "22",
+      "21"
+    ],
+    "answer": "21",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "Use Ohm’s law."
+  },
+  {
+    "prompt": "A link transfers 21 megabits per second for 8 seconds. How many megabits are transferred?",
+    "choices": [
+      "176",
+      "21",
+      "84",
+      "168"
+    ],
+    "answer": "168",
+    "category": "Technology",
+    "difficulty": "Medium",
+    "hint": "Multiply rate by duration."
+  },
+  {
+    "prompt": "What does sum(range(22)) return?",
+    "choices": [
+      "231",
+      "253",
+      "230",
+      "232"
+    ],
+    "answer": "231",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "Add integers from zero through stop minus one."
+  },
+  {
+    "prompt": "A Counter instance starts at 22. Its increment method adds 2. What is its value after three calls?",
+    "choices": [
+      "25",
+      "24",
+      "30",
+      "28"
+    ],
+    "answer": "28",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "Each method call changes the instance state."
+  },
+  {
+    "prompt": "A 44 V supply is across a 2 ohm resistor. What is the current in amperes?",
+    "choices": [
+      "88",
+      "23",
+      "44",
+      "22"
+    ],
+    "answer": "22",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "Use Ohm’s law."
+  },
+  {
+    "prompt": "A link transfers 22 megabits per second for 8 seconds. How many megabits are transferred?",
+    "choices": [
+      "88",
+      "184",
+      "176",
+      "22"
+    ],
+    "answer": "176",
+    "category": "Technology",
+    "difficulty": "Medium",
+    "hint": "Multiply rate by duration."
+  },
+  {
+    "prompt": "What does sum(range(23)) return?",
+    "choices": [
+      "253",
+      "252",
+      "254",
+      "276"
+    ],
+    "answer": "253",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "Add integers from zero through stop minus one."
+  },
+  {
+    "prompt": "A Counter instance starts at 23. Its increment method adds 2. What is its value after three calls?",
+    "choices": [
+      "31",
+      "29",
+      "26",
+      "25"
+    ],
+    "answer": "29",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "Each method call changes the instance state."
+  },
+  {
+    "prompt": "A 46 V supply is across a 2 ohm resistor. What is the current in amperes?",
+    "choices": [
+      "46",
+      "92",
+      "23",
+      "24"
+    ],
+    "answer": "23",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "Use Ohm’s law."
+  },
+  {
+    "prompt": "A link transfers 23 megabits per second for 8 seconds. How many megabits are transferred?",
+    "choices": [
+      "184",
+      "192",
+      "23",
+      "92"
+    ],
+    "answer": "184",
+    "category": "Technology",
+    "difficulty": "Medium",
+    "hint": "Multiply rate by duration."
+  },
+  {
+    "prompt": "What does sum(range(24)) return?",
+    "choices": [
+      "277",
+      "276",
+      "300",
+      "275"
+    ],
+    "answer": "276",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "Add integers from zero through stop minus one."
+  },
+  {
+    "prompt": "A Counter instance starts at 24. Its increment method adds 2. What is its value after three calls?",
+    "choices": [
+      "30",
+      "26",
+      "32",
+      "27"
+    ],
+    "answer": "30",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "Each method call changes the instance state."
+  },
+  {
+    "prompt": "A 48 V supply is across a 2 ohm resistor. What is the current in amperes?",
+    "choices": [
+      "25",
+      "96",
+      "48",
+      "24"
+    ],
+    "answer": "24",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "Use Ohm’s law."
+  },
+  {
+    "prompt": "A link transfers 24 megabits per second for 8 seconds. How many megabits are transferred?",
+    "choices": [
+      "24",
+      "192",
+      "96",
+      "200"
+    ],
+    "answer": "192",
+    "category": "Technology",
+    "difficulty": "Medium",
+    "hint": "Multiply rate by duration."
+  },
+  {
+    "prompt": "What does sum(range(25)) return?",
+    "choices": [
+      "300",
+      "299",
+      "301",
+      "325"
+    ],
+    "answer": "300",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "Add integers from zero through stop minus one."
+  },
+  {
+    "prompt": "A Counter instance starts at 25. Its increment method adds 2. What is its value after three calls?",
+    "choices": [
+      "28",
+      "31",
+      "33",
+      "27"
+    ],
+    "answer": "31",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "Each method call changes the instance state."
+  },
+  {
+    "prompt": "A 50 V supply is across a 2 ohm resistor. What is the current in amperes?",
+    "choices": [
+      "50",
+      "25",
+      "26",
+      "100"
+    ],
+    "answer": "25",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "Use Ohm’s law."
+  },
+  {
+    "prompt": "A link transfers 25 megabits per second for 8 seconds. How many megabits are transferred?",
+    "choices": [
+      "100",
+      "25",
+      "208",
+      "200"
+    ],
+    "answer": "200",
+    "category": "Technology",
+    "difficulty": "Medium",
+    "hint": "Multiply rate by duration."
+  },
+  {
+    "prompt": "What does sum(range(26)) return?",
+    "choices": [
+      "325",
+      "326",
+      "351",
+      "324"
+    ],
+    "answer": "325",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "Add integers from zero through stop minus one."
+  },
+  {
+    "prompt": "A Counter instance starts at 26. Its increment method adds 2. What is its value after three calls?",
+    "choices": [
+      "28",
+      "32",
+      "34",
+      "29"
+    ],
+    "answer": "32",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "Each method call changes the instance state."
+  },
+  {
+    "prompt": "A 52 V supply is across a 2 ohm resistor. What is the current in amperes?",
+    "choices": [
+      "52",
+      "104",
+      "27",
+      "26"
+    ],
+    "answer": "26",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "Use Ohm’s law."
+  },
+  {
+    "prompt": "A link transfers 26 megabits per second for 8 seconds. How many megabits are transferred?",
+    "choices": [
+      "216",
+      "104",
+      "208",
+      "26"
+    ],
+    "answer": "208",
+    "category": "Technology",
+    "difficulty": "Medium",
+    "hint": "Multiply rate by duration."
+  },
+  {
+    "prompt": "What does sum(range(27)) return?",
+    "choices": [
+      "378",
+      "351",
+      "352",
+      "350"
+    ],
+    "answer": "351",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "Add integers from zero through stop minus one."
+  },
+  {
+    "prompt": "A Counter instance starts at 27. Its increment method adds 2. What is its value after three calls?",
+    "choices": [
+      "35",
+      "29",
+      "33",
+      "30"
+    ],
+    "answer": "33",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "Each method call changes the instance state."
+  },
+  {
+    "prompt": "A 54 V supply is across a 2 ohm resistor. What is the current in amperes?",
+    "choices": [
+      "54",
+      "108",
+      "28",
+      "27"
+    ],
+    "answer": "27",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "Use Ohm’s law."
+  },
+  {
+    "prompt": "A link transfers 27 megabits per second for 8 seconds. How many megabits are transferred?",
+    "choices": [
+      "216",
+      "27",
+      "224",
+      "108"
+    ],
+    "answer": "216",
+    "category": "Technology",
+    "difficulty": "Medium",
+    "hint": "Multiply rate by duration."
+  },
+  {
+    "prompt": "What does sum(range(28)) return?",
+    "choices": [
+      "379",
+      "378",
+      "377",
+      "406"
+    ],
+    "answer": "378",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "Add integers from zero through stop minus one."
+  },
+  {
+    "prompt": "A Counter instance starts at 28. Its increment method adds 2. What is its value after three calls?",
+    "choices": [
+      "36",
+      "31",
+      "30",
+      "34"
+    ],
+    "answer": "34",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "Each method call changes the instance state."
+  },
+  {
+    "prompt": "A 56 V supply is across a 2 ohm resistor. What is the current in amperes?",
+    "choices": [
+      "28",
+      "112",
+      "56",
+      "29"
+    ],
+    "answer": "28",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "Use Ohm’s law."
+  },
+  {
+    "prompt": "A link transfers 28 megabits per second for 8 seconds. How many megabits are transferred?",
+    "choices": [
+      "224",
+      "112",
+      "28",
+      "232"
+    ],
+    "answer": "224",
+    "category": "Technology",
+    "difficulty": "Medium",
+    "hint": "Multiply rate by duration."
+  },
+  {
+    "prompt": "What does sum(range(29)) return?",
+    "choices": [
+      "435",
+      "407",
+      "405",
+      "406"
+    ],
+    "answer": "406",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "Add integers from zero through stop minus one."
+  },
+  {
+    "prompt": "A Counter instance starts at 29. Its increment method adds 2. What is its value after three calls?",
+    "choices": [
+      "31",
+      "37",
+      "32",
+      "35"
+    ],
+    "answer": "35",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "Each method call changes the instance state."
+  },
+  {
+    "prompt": "A 58 V supply is across a 2 ohm resistor. What is the current in amperes?",
+    "choices": [
+      "29",
+      "116",
+      "30",
+      "58"
+    ],
+    "answer": "29",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "Use Ohm’s law."
+  },
+  {
+    "prompt": "A link transfers 29 megabits per second for 8 seconds. How many megabits are transferred?",
+    "choices": [
+      "29",
+      "116",
+      "240",
+      "232"
+    ],
+    "answer": "232",
+    "category": "Technology",
+    "difficulty": "Medium",
+    "hint": "Multiply rate by duration."
+  },
+  {
+    "prompt": "What does sum(range(30)) return?",
+    "choices": [
+      "465",
+      "436",
+      "434",
+      "435"
+    ],
+    "answer": "435",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "Add integers from zero through stop minus one."
+  },
+  {
+    "prompt": "A Counter instance starts at 30. Its increment method adds 2. What is its value after three calls?",
+    "choices": [
+      "32",
+      "38",
+      "33",
+      "36"
+    ],
+    "answer": "36",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "Each method call changes the instance state."
+  },
+  {
+    "prompt": "A 60 V supply is across a 2 ohm resistor. What is the current in amperes?",
+    "choices": [
+      "120",
+      "31",
+      "30",
+      "60"
+    ],
+    "answer": "30",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "Use Ohm’s law."
+  },
+  {
+    "prompt": "A link transfers 30 megabits per second for 8 seconds. How many megabits are transferred?",
+    "choices": [
+      "240",
+      "120",
+      "30",
+      "248"
+    ],
+    "answer": "240",
+    "category": "Technology",
+    "difficulty": "Medium",
+    "hint": "Multiply rate by duration."
+  },
+  {
+    "prompt": "What does sum(range(31)) return?",
+    "choices": [
+      "464",
+      "496",
+      "466",
+      "465"
+    ],
+    "answer": "465",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "Add integers from zero through stop minus one."
+  },
+  {
+    "prompt": "A Counter instance starts at 31. Its increment method adds 2. What is its value after three calls?",
+    "choices": [
+      "37",
+      "39",
+      "33",
+      "34"
+    ],
+    "answer": "37",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "Each method call changes the instance state."
+  },
+  {
+    "prompt": "A 62 V supply is across a 2 ohm resistor. What is the current in amperes?",
+    "choices": [
+      "31",
+      "62",
+      "32",
+      "124"
+    ],
+    "answer": "31",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "Use Ohm’s law."
+  },
+  {
+    "prompt": "A link transfers 31 megabits per second for 8 seconds. How many megabits are transferred?",
+    "choices": [
+      "124",
+      "256",
+      "248",
+      "31"
+    ],
+    "answer": "248",
+    "category": "Technology",
+    "difficulty": "Medium",
+    "hint": "Multiply rate by duration."
+  },
+  {
+    "prompt": "What does sum(range(32)) return?",
+    "choices": [
+      "497",
+      "528",
+      "496",
+      "495"
+    ],
+    "answer": "496",
+    "category": "Python",
+    "difficulty": "Medium",
+    "hint": "Add integers from zero through stop minus one."
+  },
+  {
+    "prompt": "A Counter instance starts at 32. Its increment method adds 2. What is its value after three calls?",
+    "choices": [
+      "38",
+      "40",
+      "34",
+      "35"
+    ],
+    "answer": "38",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "hint": "Each method call changes the instance state."
+  },
+  {
+    "prompt": "A 64 V supply is across a 2 ohm resistor. What is the current in amperes?",
+    "choices": [
+      "33",
+      "64",
+      "32",
+      "128"
+    ],
+    "answer": "32",
+    "category": "Computer Engineering",
+    "difficulty": "Medium",
+    "hint": "Use Ohm’s law."
+  },
+  {
+    "prompt": "A link transfers 32 megabits per second for 8 seconds. How many megabits are transferred?",
+    "choices": [
+      "32",
+      "264",
+      "256",
+      "128"
+    ],
+    "answer": "256",
+    "category": "Technology",
+    "difficulty": "Medium",
+    "hint": "Multiply rate by duration."
+  },
+  {
+    "prompt": "What is the value of [x*x for x in range(3)][-1]?",
+    "choices": [
+      "2",
+      "5",
+      "9",
+      "4"
+    ],
+    "answer": "4",
+    "category": "Python",
+    "difficulty": "Hard",
+    "hint": "The last element uses the largest value in range."
+  },
+  {
+    "prompt": "A subclass overrides cost() to return twice super().cost() plus 3. If the base method returns 3, what does the subclass return?",
+    "choices": [
+      "9",
+      "12",
+      "6",
+      "15"
+    ],
+    "answer": "9",
+    "category": "OOP",
+    "difficulty": "Hard",
+    "hint": "Evaluate the inherited method first."
+  },
+  {
+    "prompt": "What is the decimal value of binary 100011?",
+    "choices": [
+      "34",
+      "35",
+      "37",
+      "36"
+    ],
+    "answer": "35",
+    "category": "Computer Engineering",
+    "difficulty": "Hard",
+    "hint": "Sum the powers of two at set bits."
+  },
+  {
+    "prompt": "An uncompressed file of 24 MB is reduced by 75%. What is its new size in MB?",
+    "choices": [
+      "24",
+      "18",
+      "12",
+      "6"
+    ],
+    "answer": "6",
+    "category": "Technology",
+    "difficulty": "Hard",
+    "hint": "A quarter of the original remains."
+  },
+  {
+    "prompt": "What is the value of [x*x for x in range(4)][-1]?",
+    "choices": [
+      "3",
+      "10",
+      "9",
+      "16"
+    ],
+    "answer": "9",
+    "category": "Python",
+    "difficulty": "Hard",
+    "hint": "The last element uses the largest value in range."
+  },
+  {
+    "prompt": "A subclass overrides cost() to return twice super().cost() plus 3. If the base method returns 4, what does the subclass return?",
+    "choices": [
+      "8",
+      "15",
+      "7",
+      "11"
+    ],
+    "answer": "11",
+    "category": "OOP",
+    "difficulty": "Hard",
+    "hint": "Evaluate the inherited method first."
+  },
+  {
+    "prompt": "What is the decimal value of binary 100100?",
+    "choices": [
+      "35",
+      "36",
+      "37",
+      "38"
+    ],
+    "answer": "36",
+    "category": "Computer Engineering",
+    "difficulty": "Hard",
+    "hint": "Sum the powers of two at set bits."
+  },
+  {
+    "prompt": "An uncompressed file of 32 MB is reduced by 75%. What is its new size in MB?",
+    "choices": [
+      "32",
+      "8",
+      "16",
+      "24"
+    ],
+    "answer": "8",
+    "category": "Technology",
+    "difficulty": "Hard",
+    "hint": "A quarter of the original remains."
+  },
+  {
+    "prompt": "What is the value of [x*x for x in range(5)][-1]?",
+    "choices": [
+      "4",
+      "17",
+      "25",
+      "16"
+    ],
+    "answer": "16",
+    "category": "Python",
+    "difficulty": "Hard",
+    "hint": "The last element uses the largest value in range."
+  },
+  {
+    "prompt": "A subclass overrides cost() to return twice super().cost() plus 3. If the base method returns 5, what does the subclass return?",
+    "choices": [
+      "13",
+      "8",
+      "18",
+      "10"
+    ],
+    "answer": "13",
+    "category": "OOP",
+    "difficulty": "Hard",
+    "hint": "Evaluate the inherited method first."
+  },
+  {
+    "prompt": "What is the decimal value of binary 100101?",
+    "choices": [
+      "38",
+      "37",
+      "36",
+      "39"
+    ],
+    "answer": "37",
+    "category": "Computer Engineering",
+    "difficulty": "Hard",
+    "hint": "Sum the powers of two at set bits."
+  },
+  {
+    "prompt": "An uncompressed file of 40 MB is reduced by 75%. What is its new size in MB?",
+    "choices": [
+      "10",
+      "20",
+      "40",
+      "30"
+    ],
+    "answer": "10",
+    "category": "Technology",
+    "difficulty": "Hard",
+    "hint": "A quarter of the original remains."
+  },
+  {
+    "prompt": "What is the value of [x*x for x in range(6)][-1]?",
+    "choices": [
+      "26",
+      "36",
+      "5",
+      "25"
+    ],
+    "answer": "25",
+    "category": "Python",
+    "difficulty": "Hard",
+    "hint": "The last element uses the largest value in range."
+  },
+  {
+    "prompt": "A subclass overrides cost() to return twice super().cost() plus 3. If the base method returns 6, what does the subclass return?",
+    "choices": [
+      "9",
+      "15",
+      "21",
+      "12"
+    ],
+    "answer": "15",
+    "category": "OOP",
+    "difficulty": "Hard",
+    "hint": "Evaluate the inherited method first."
+  },
+  {
+    "prompt": "What is the decimal value of binary 100110?",
+    "choices": [
+      "39",
+      "37",
+      "40",
+      "38"
+    ],
+    "answer": "38",
+    "category": "Computer Engineering",
+    "difficulty": "Hard",
+    "hint": "Sum the powers of two at set bits."
+  },
+  {
+    "prompt": "An uncompressed file of 48 MB is reduced by 75%. What is its new size in MB?",
+    "choices": [
+      "36",
+      "24",
+      "12",
+      "48"
+    ],
+    "answer": "12",
+    "category": "Technology",
+    "difficulty": "Hard",
+    "hint": "A quarter of the original remains."
+  },
+  {
+    "prompt": "What is the value of [x*x for x in range(7)][-1]?",
+    "choices": [
+      "37",
+      "36",
+      "49",
+      "6"
+    ],
+    "answer": "36",
+    "category": "Python",
+    "difficulty": "Hard",
+    "hint": "The last element uses the largest value in range."
+  },
+  {
+    "prompt": "A subclass overrides cost() to return twice super().cost() plus 3. If the base method returns 7, what does the subclass return?",
+    "choices": [
+      "24",
+      "17",
+      "10",
+      "14"
+    ],
+    "answer": "17",
+    "category": "OOP",
+    "difficulty": "Hard",
+    "hint": "Evaluate the inherited method first."
+  },
+  {
+    "prompt": "What is the decimal value of binary 100111?",
+    "choices": [
+      "38",
+      "39",
+      "41",
+      "40"
+    ],
+    "answer": "39",
+    "category": "Computer Engineering",
+    "difficulty": "Hard",
+    "hint": "Sum the powers of two at set bits."
+  },
+  {
+    "prompt": "An uncompressed file of 56 MB is reduced by 75%. What is its new size in MB?",
+    "choices": [
+      "28",
+      "42",
+      "14",
+      "56"
+    ],
+    "answer": "14",
+    "category": "Technology",
+    "difficulty": "Hard",
+    "hint": "A quarter of the original remains."
+  },
+  {
+    "prompt": "What is the value of [x*x for x in range(8)][-1]?",
+    "choices": [
+      "7",
+      "49",
+      "50",
+      "64"
+    ],
+    "answer": "49",
+    "category": "Python",
+    "difficulty": "Hard",
+    "hint": "The last element uses the largest value in range."
+  },
+  {
+    "prompt": "A subclass overrides cost() to return twice super().cost() plus 3. If the base method returns 8, what does the subclass return?",
+    "choices": [
+      "27",
+      "19",
+      "16",
+      "11"
+    ],
+    "answer": "19",
+    "category": "OOP",
+    "difficulty": "Hard",
+    "hint": "Evaluate the inherited method first."
+  },
+  {
+    "prompt": "What is the decimal value of binary 101000?",
+    "choices": [
+      "41",
+      "40",
+      "42",
+      "39"
+    ],
+    "answer": "40",
+    "category": "Computer Engineering",
+    "difficulty": "Hard",
+    "hint": "Sum the powers of two at set bits."
+  },
+  {
+    "prompt": "An uncompressed file of 64 MB is reduced by 75%. What is its new size in MB?",
+    "choices": [
+      "16",
+      "48",
+      "32",
+      "64"
+    ],
+    "answer": "16",
+    "category": "Technology",
+    "difficulty": "Hard",
+    "hint": "A quarter of the original remains."
+  },
+  {
+    "prompt": "What is the value of [x*x for x in range(9)][-1]?",
+    "choices": [
+      "65",
+      "8",
+      "64",
+      "81"
+    ],
+    "answer": "64",
+    "category": "Python",
+    "difficulty": "Hard",
+    "hint": "The last element uses the largest value in range."
+  },
+  {
+    "prompt": "A subclass overrides cost() to return twice super().cost() plus 3. If the base method returns 9, what does the subclass return?",
+    "choices": [
+      "30",
+      "21",
+      "12",
+      "18"
+    ],
+    "answer": "21",
+    "category": "OOP",
+    "difficulty": "Hard",
+    "hint": "Evaluate the inherited method first."
+  },
+  {
+    "prompt": "What is the decimal value of binary 101001?",
+    "choices": [
+      "41",
+      "43",
+      "42",
+      "40"
+    ],
+    "answer": "41",
+    "category": "Computer Engineering",
+    "difficulty": "Hard",
+    "hint": "Sum the powers of two at set bits."
+  },
+  {
+    "prompt": "An uncompressed file of 72 MB is reduced by 75%. What is its new size in MB?",
+    "choices": [
+      "36",
+      "54",
+      "72",
+      "18"
+    ],
+    "answer": "18",
+    "category": "Technology",
+    "difficulty": "Hard",
+    "hint": "A quarter of the original remains."
+  },
+  {
+    "prompt": "What is the value of [x*x for x in range(10)][-1]?",
+    "choices": [
+      "81",
+      "100",
+      "82",
+      "9"
+    ],
+    "answer": "81",
+    "category": "Python",
+    "difficulty": "Hard",
+    "hint": "The last element uses the largest value in range."
+  },
+  {
+    "prompt": "A subclass overrides cost() to return twice super().cost() plus 3. If the base method returns 10, what does the subclass return?",
+    "choices": [
+      "23",
+      "13",
+      "33",
+      "20"
+    ],
+    "answer": "23",
+    "category": "OOP",
+    "difficulty": "Hard",
+    "hint": "Evaluate the inherited method first."
+  },
+  {
+    "prompt": "What is the decimal value of binary 101010?",
+    "choices": [
+      "42",
+      "41",
+      "43",
+      "44"
+    ],
+    "answer": "42",
+    "category": "Computer Engineering",
+    "difficulty": "Hard",
+    "hint": "Sum the powers of two at set bits."
+  },
+  {
+    "prompt": "An uncompressed file of 80 MB is reduced by 75%. What is its new size in MB?",
+    "choices": [
+      "40",
+      "80",
+      "20",
+      "60"
+    ],
+    "answer": "20",
+    "category": "Technology",
+    "difficulty": "Hard",
+    "hint": "A quarter of the original remains."
+  },
+  {
+    "prompt": "What is the value of [x*x for x in range(11)][-1]?",
+    "choices": [
+      "121",
+      "10",
+      "101",
+      "100"
+    ],
+    "answer": "100",
+    "category": "Python",
+    "difficulty": "Hard",
+    "hint": "The last element uses the largest value in range."
+  },
+  {
+    "prompt": "A subclass overrides cost() to return twice super().cost() plus 3. If the base method returns 11, what does the subclass return?",
+    "choices": [
+      "14",
+      "25",
+      "22",
+      "36"
+    ],
+    "answer": "25",
+    "category": "OOP",
+    "difficulty": "Hard",
+    "hint": "Evaluate the inherited method first."
+  },
+  {
+    "prompt": "What is the decimal value of binary 101011?",
+    "choices": [
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "answer": "43",
+    "category": "Computer Engineering",
+    "difficulty": "Hard",
+    "hint": "Sum the powers of two at set bits."
+  },
+  {
+    "prompt": "An uncompressed file of 88 MB is reduced by 75%. What is its new size in MB?",
+    "choices": [
+      "44",
+      "66",
+      "22",
+      "88"
+    ],
+    "answer": "22",
+    "category": "Technology",
+    "difficulty": "Hard",
+    "hint": "A quarter of the original remains."
+  },
+  {
+    "prompt": "What is the value of [x*x for x in range(12)][-1]?",
+    "choices": [
+      "122",
+      "121",
+      "144",
+      "11"
+    ],
+    "answer": "121",
+    "category": "Python",
+    "difficulty": "Hard",
+    "hint": "The last element uses the largest value in range."
+  },
+  {
+    "prompt": "A subclass overrides cost() to return twice super().cost() plus 3. If the base method returns 12, what does the subclass return?",
+    "choices": [
+      "27",
+      "39",
+      "24",
+      "15"
+    ],
+    "answer": "27",
+    "category": "OOP",
+    "difficulty": "Hard",
+    "hint": "Evaluate the inherited method first."
+  },
+  {
+    "prompt": "What is the decimal value of binary 101100?",
+    "choices": [
+      "43",
+      "45",
+      "46",
+      "44"
+    ],
+    "answer": "44",
+    "category": "Computer Engineering",
+    "difficulty": "Hard",
+    "hint": "Sum the powers of two at set bits."
+  },
+  {
+    "prompt": "An uncompressed file of 96 MB is reduced by 75%. What is its new size in MB?",
+    "choices": [
+      "72",
+      "48",
+      "96",
+      "24"
+    ],
+    "answer": "24",
+    "category": "Technology",
+    "difficulty": "Hard",
+    "hint": "A quarter of the original remains."
+  },
+  {
+    "prompt": "What is the value of [x*x for x in range(13)][-1]?",
+    "choices": [
+      "12",
+      "169",
+      "144",
+      "145"
+    ],
+    "answer": "144",
+    "category": "Python",
+    "difficulty": "Hard",
+    "hint": "The last element uses the largest value in range."
+  },
+  {
+    "prompt": "A subclass overrides cost() to return twice super().cost() plus 3. If the base method returns 13, what does the subclass return?",
+    "choices": [
+      "26",
+      "29",
+      "42",
+      "16"
+    ],
+    "answer": "29",
+    "category": "OOP",
+    "difficulty": "Hard",
+    "hint": "Evaluate the inherited method first."
+  },
+  {
+    "prompt": "What is the decimal value of binary 101101?",
+    "choices": [
+      "47",
+      "45",
+      "46",
+      "44"
+    ],
+    "answer": "45",
+    "category": "Computer Engineering",
+    "difficulty": "Hard",
+    "hint": "Sum the powers of two at set bits."
+  },
+  {
+    "prompt": "An uncompressed file of 104 MB is reduced by 75%. What is its new size in MB?",
+    "choices": [
+      "52",
+      "78",
+      "104",
+      "26"
+    ],
+    "answer": "26",
+    "category": "Technology",
+    "difficulty": "Hard",
+    "hint": "A quarter of the original remains."
+  },
+  {
+    "prompt": "What is the value of [x*x for x in range(14)][-1]?",
+    "choices": [
+      "13",
+      "169",
+      "170",
+      "196"
+    ],
+    "answer": "169",
+    "category": "Python",
+    "difficulty": "Hard",
+    "hint": "The last element uses the largest value in range."
+  },
+  {
+    "prompt": "A subclass overrides cost() to return twice super().cost() plus 3. If the base method returns 14, what does the subclass return?",
+    "choices": [
+      "28",
+      "17",
+      "45",
+      "31"
+    ],
+    "answer": "31",
+    "category": "OOP",
+    "difficulty": "Hard",
+    "hint": "Evaluate the inherited method first."
+  },
+  {
+    "prompt": "What is the decimal value of binary 101110?",
+    "choices": [
+      "46",
+      "45",
+      "48",
+      "47"
+    ],
+    "answer": "46",
+    "category": "Computer Engineering",
+    "difficulty": "Hard",
+    "hint": "Sum the powers of two at set bits."
+  },
+  {
+    "prompt": "An uncompressed file of 112 MB is reduced by 75%. What is its new size in MB?",
+    "choices": [
+      "56",
+      "112",
+      "84",
+      "28"
+    ],
+    "answer": "28",
+    "category": "Technology",
+    "difficulty": "Hard",
+    "hint": "A quarter of the original remains."
+  },
+  {
+    "prompt": "What is the value of [x*x for x in range(15)][-1]?",
+    "choices": [
+      "14",
+      "196",
+      "197",
+      "225"
+    ],
+    "answer": "196",
+    "category": "Python",
+    "difficulty": "Hard",
+    "hint": "The last element uses the largest value in range."
+  },
+  {
+    "prompt": "A subclass overrides cost() to return twice super().cost() plus 3. If the base method returns 15, what does the subclass return?",
+    "choices": [
+      "30",
+      "33",
+      "48",
+      "18"
+    ],
+    "answer": "33",
+    "category": "OOP",
+    "difficulty": "Hard",
+    "hint": "Evaluate the inherited method first."
+  },
+  {
+    "prompt": "What is the decimal value of binary 101111?",
+    "choices": [
+      "47",
+      "49",
+      "46",
+      "48"
+    ],
+    "answer": "47",
+    "category": "Computer Engineering",
+    "difficulty": "Hard",
+    "hint": "Sum the powers of two at set bits."
+  },
+  {
+    "prompt": "An uncompressed file of 120 MB is reduced by 75%. What is its new size in MB?",
+    "choices": [
+      "120",
+      "60",
+      "30",
+      "90"
+    ],
+    "answer": "30",
+    "category": "Technology",
+    "difficulty": "Hard",
+    "hint": "A quarter of the original remains."
+  },
+  {
+    "prompt": "What is the value of [x*x for x in range(16)][-1]?",
+    "choices": [
+      "256",
+      "15",
+      "225",
+      "226"
+    ],
+    "answer": "225",
+    "category": "Python",
+    "difficulty": "Hard",
+    "hint": "The last element uses the largest value in range."
+  },
+  {
+    "prompt": "A subclass overrides cost() to return twice super().cost() plus 3. If the base method returns 16, what does the subclass return?",
+    "choices": [
+      "32",
+      "19",
+      "35",
+      "51"
+    ],
+    "answer": "35",
+    "category": "OOP",
+    "difficulty": "Hard",
+    "hint": "Evaluate the inherited method first."
+  },
+  {
+    "prompt": "What is the decimal value of binary 110000?",
+    "choices": [
+      "49",
+      "50",
+      "47",
+      "48"
+    ],
+    "answer": "48",
+    "category": "Computer Engineering",
+    "difficulty": "Hard",
+    "hint": "Sum the powers of two at set bits."
+  },
+  {
+    "prompt": "An uncompressed file of 128 MB is reduced by 75%. What is its new size in MB?",
+    "choices": [
+      "96",
+      "64",
+      "128",
+      "32"
+    ],
+    "answer": "32",
+    "category": "Technology",
+    "difficulty": "Hard",
+    "hint": "A quarter of the original remains."
+  },
+  {
+    "prompt": "What is the value of [x*x for x in range(17)][-1]?",
+    "choices": [
+      "257",
+      "16",
+      "256",
+      "289"
+    ],
+    "answer": "256",
+    "category": "Python",
+    "difficulty": "Hard",
+    "hint": "The last element uses the largest value in range."
+  },
+  {
+    "prompt": "A subclass overrides cost() to return twice super().cost() plus 3. If the base method returns 17, what does the subclass return?",
+    "choices": [
+      "34",
+      "20",
+      "54",
+      "37"
+    ],
+    "answer": "37",
+    "category": "OOP",
+    "difficulty": "Hard",
+    "hint": "Evaluate the inherited method first."
+  },
+  {
+    "prompt": "What is the decimal value of binary 110001?",
+    "choices": [
+      "48",
+      "51",
+      "50",
+      "49"
+    ],
+    "answer": "49",
+    "category": "Computer Engineering",
+    "difficulty": "Hard",
+    "hint": "Sum the powers of two at set bits."
+  },
+  {
+    "prompt": "An uncompressed file of 136 MB is reduced by 75%. What is its new size in MB?",
+    "choices": [
+      "68",
+      "34",
+      "102",
+      "136"
+    ],
+    "answer": "34",
+    "category": "Technology",
+    "difficulty": "Hard",
+    "hint": "A quarter of the original remains."
+  },
+  {
+    "prompt": "What is the value of [x*x for x in range(18)][-1]?",
+    "choices": [
+      "324",
+      "290",
+      "17",
+      "289"
+    ],
+    "answer": "289",
+    "category": "Python",
+    "difficulty": "Hard",
+    "hint": "The last element uses the largest value in range."
+  },
+  {
+    "prompt": "A subclass overrides cost() to return twice super().cost() plus 3. If the base method returns 18, what does the subclass return?",
+    "choices": [
+      "21",
+      "36",
+      "57",
+      "39"
+    ],
+    "answer": "39",
+    "category": "OOP",
+    "difficulty": "Hard",
+    "hint": "Evaluate the inherited method first."
+  },
+  {
+    "prompt": "What is the decimal value of binary 110010?",
+    "choices": [
+      "51",
+      "50",
+      "52",
+      "49"
+    ],
+    "answer": "50",
+    "category": "Computer Engineering",
+    "difficulty": "Hard",
+    "hint": "Sum the powers of two at set bits."
+  },
+  {
+    "prompt": "An uncompressed file of 144 MB is reduced by 75%. What is its new size in MB?",
+    "choices": [
+      "36",
+      "72",
+      "108",
+      "144"
+    ],
+    "answer": "36",
+    "category": "Technology",
+    "difficulty": "Hard",
+    "hint": "A quarter of the original remains."
+  },
+  {
+    "prompt": "What is the value of [x*x for x in range(19)][-1]?",
+    "choices": [
+      "361",
+      "18",
+      "324",
+      "325"
+    ],
+    "answer": "324",
+    "category": "Python",
+    "difficulty": "Hard",
+    "hint": "The last element uses the largest value in range."
+  },
+  {
+    "prompt": "A subclass overrides cost() to return twice super().cost() plus 3. If the base method returns 19, what does the subclass return?",
+    "choices": [
+      "22",
+      "41",
+      "60",
+      "38"
+    ],
+    "answer": "41",
+    "category": "OOP",
+    "difficulty": "Hard",
+    "hint": "Evaluate the inherited method first."
+  },
+  {
+    "prompt": "What is the decimal value of binary 110011?",
+    "choices": [
+      "51",
+      "52",
+      "50",
+      "53"
+    ],
+    "answer": "51",
+    "category": "Computer Engineering",
+    "difficulty": "Hard",
+    "hint": "Sum the powers of two at set bits."
+  },
+  {
+    "prompt": "An uncompressed file of 152 MB is reduced by 75%. What is its new size in MB?",
+    "choices": [
+      "114",
+      "38",
+      "152",
+      "76"
+    ],
+    "answer": "38",
+    "category": "Technology",
+    "difficulty": "Hard",
+    "hint": "A quarter of the original remains."
+  },
+  {
+    "prompt": "What is the value of [x*x for x in range(20)][-1]?",
+    "choices": [
+      "19",
+      "400",
+      "362",
+      "361"
+    ],
+    "answer": "361",
+    "category": "Python",
+    "difficulty": "Hard",
+    "hint": "The last element uses the largest value in range."
+  },
+  {
+    "prompt": "A subclass overrides cost() to return twice super().cost() plus 3. If the base method returns 20, what does the subclass return?",
+    "choices": [
+      "40",
+      "63",
+      "43",
+      "23"
+    ],
+    "answer": "43",
+    "category": "OOP",
+    "difficulty": "Hard",
+    "hint": "Evaluate the inherited method first."
+  },
+  {
+    "prompt": "What is the decimal value of binary 110100?",
+    "choices": [
+      "52",
+      "53",
+      "51",
+      "54"
+    ],
+    "answer": "52",
+    "category": "Computer Engineering",
+    "difficulty": "Hard",
+    "hint": "Sum the powers of two at set bits."
+  },
+  {
+    "prompt": "An uncompressed file of 160 MB is reduced by 75%. What is its new size in MB?",
+    "choices": [
+      "120",
+      "80",
+      "40",
+      "160"
+    ],
+    "answer": "40",
+    "category": "Technology",
+    "difficulty": "Hard",
+    "hint": "A quarter of the original remains."
+  },
+  {
+    "prompt": "What is the value of [x*x for x in range(21)][-1]?",
+    "choices": [
+      "400",
+      "20",
+      "401",
+      "441"
+    ],
+    "answer": "400",
+    "category": "Python",
+    "difficulty": "Hard",
+    "hint": "The last element uses the largest value in range."
+  },
+  {
+    "prompt": "A subclass overrides cost() to return twice super().cost() plus 3. If the base method returns 21, what does the subclass return?",
+    "choices": [
+      "24",
+      "66",
+      "42",
+      "45"
+    ],
+    "answer": "45",
+    "category": "OOP",
+    "difficulty": "Hard",
+    "hint": "Evaluate the inherited method first."
+  },
+  {
+    "prompt": "What is the decimal value of binary 110101?",
+    "choices": [
+      "55",
+      "54",
+      "53",
+      "52"
+    ],
+    "answer": "53",
+    "category": "Computer Engineering",
+    "difficulty": "Hard",
+    "hint": "Sum the powers of two at set bits."
+  },
+  {
+    "prompt": "An uncompressed file of 168 MB is reduced by 75%. What is its new size in MB?",
+    "choices": [
+      "168",
+      "42",
+      "126",
+      "84"
+    ],
+    "answer": "42",
+    "category": "Technology",
+    "difficulty": "Hard",
+    "hint": "A quarter of the original remains."
+  },
+  {
+    "prompt": "What is the value of [x*x for x in range(22)][-1]?",
+    "choices": [
+      "441",
+      "484",
+      "442",
+      "21"
+    ],
+    "answer": "441",
+    "category": "Python",
+    "difficulty": "Hard",
+    "hint": "The last element uses the largest value in range."
+  },
+  {
+    "prompt": "A subclass overrides cost() to return twice super().cost() plus 3. If the base method returns 22, what does the subclass return?",
+    "choices": [
+      "25",
+      "69",
+      "44",
+      "47"
+    ],
+    "answer": "47",
+    "category": "OOP",
+    "difficulty": "Hard",
+    "hint": "Evaluate the inherited method first."
+  },
+  {
+    "prompt": "What is the decimal value of binary 110110?",
+    "choices": [
+      "53",
+      "56",
+      "54",
+      "55"
+    ],
+    "answer": "54",
+    "category": "Computer Engineering",
+    "difficulty": "Hard",
+    "hint": "Sum the powers of two at set bits."
+  },
+  {
+    "prompt": "An uncompressed file of 176 MB is reduced by 75%. What is its new size in MB?",
+    "choices": [
+      "44",
+      "176",
+      "88",
+      "132"
+    ],
+    "answer": "44",
+    "category": "Technology",
+    "difficulty": "Hard",
+    "hint": "A quarter of the original remains."
+  },
+  {
+    "prompt": "What is the value of [x*x for x in range(23)][-1]?",
+    "choices": [
+      "485",
+      "22",
+      "529",
+      "484"
+    ],
+    "answer": "484",
+    "category": "Python",
+    "difficulty": "Hard",
+    "hint": "The last element uses the largest value in range."
+  },
+  {
+    "prompt": "A subclass overrides cost() to return twice super().cost() plus 3. If the base method returns 23, what does the subclass return?",
+    "choices": [
+      "49",
+      "26",
+      "46",
+      "72"
+    ],
+    "answer": "49",
+    "category": "OOP",
+    "difficulty": "Hard",
+    "hint": "Evaluate the inherited method first."
+  },
+  {
+    "prompt": "What is the decimal value of binary 110111?",
+    "choices": [
+      "54",
+      "55",
+      "57",
+      "56"
+    ],
+    "answer": "55",
+    "category": "Computer Engineering",
+    "difficulty": "Hard",
+    "hint": "Sum the powers of two at set bits."
+  },
+  {
+    "prompt": "An uncompressed file of 184 MB is reduced by 75%. What is its new size in MB?",
+    "choices": [
+      "46",
+      "184",
+      "138",
+      "92"
+    ],
+    "answer": "46",
+    "category": "Technology",
+    "difficulty": "Hard",
+    "hint": "A quarter of the original remains."
+  },
+  {
+    "prompt": "What is the value of [x*x for x in range(24)][-1]?",
+    "choices": [
+      "530",
+      "23",
+      "529",
+      "576"
+    ],
+    "answer": "529",
+    "category": "Python",
+    "difficulty": "Hard",
+    "hint": "The last element uses the largest value in range."
+  },
+  {
+    "prompt": "A subclass overrides cost() to return twice super().cost() plus 3. If the base method returns 24, what does the subclass return?",
+    "choices": [
+      "75",
+      "48",
+      "51",
+      "27"
+    ],
+    "answer": "51",
+    "category": "OOP",
+    "difficulty": "Hard",
+    "hint": "Evaluate the inherited method first."
+  },
+  {
+    "prompt": "What is the decimal value of binary 111000?",
+    "choices": [
+      "58",
+      "56",
+      "55",
+      "57"
+    ],
+    "answer": "56",
+    "category": "Computer Engineering",
+    "difficulty": "Hard",
+    "hint": "Sum the powers of two at set bits."
+  },
+  {
+    "prompt": "An uncompressed file of 192 MB is reduced by 75%. What is its new size in MB?",
+    "choices": [
+      "192",
+      "48",
+      "96",
+      "144"
+    ],
+    "answer": "48",
+    "category": "Technology",
+    "difficulty": "Hard",
+    "hint": "A quarter of the original remains."
+  },
+  {
+    "prompt": "What is the value of [x*x for x in range(25)][-1]?",
+    "choices": [
+      "577",
+      "625",
+      "24",
+      "576"
+    ],
+    "answer": "576",
+    "category": "Python",
+    "difficulty": "Hard",
+    "hint": "The last element uses the largest value in range."
+  },
+  {
+    "prompt": "A subclass overrides cost() to return twice super().cost() plus 3. If the base method returns 25, what does the subclass return?",
+    "choices": [
+      "78",
+      "50",
+      "53",
+      "28"
+    ],
+    "answer": "53",
+    "category": "OOP",
+    "difficulty": "Hard",
+    "hint": "Evaluate the inherited method first."
+  },
+  {
+    "prompt": "What is the decimal value of binary 111001?",
+    "choices": [
+      "56",
+      "58",
+      "59",
+      "57"
+    ],
+    "answer": "57",
+    "category": "Computer Engineering",
+    "difficulty": "Hard",
+    "hint": "Sum the powers of two at set bits."
+  },
+  {
+    "prompt": "An uncompressed file of 200 MB is reduced by 75%. What is its new size in MB?",
+    "choices": [
+      "100",
+      "150",
+      "50",
+      "200"
+    ],
+    "answer": "50",
+    "category": "Technology",
+    "difficulty": "Hard",
+    "hint": "A quarter of the original remains."
+  },
+  {
+    "prompt": "What is the value of [x*x for x in range(26)][-1]?",
+    "choices": [
+      "676",
+      "626",
+      "625",
+      "25"
+    ],
+    "answer": "625",
+    "category": "Python",
+    "difficulty": "Hard",
+    "hint": "The last element uses the largest value in range."
+  },
+  {
+    "prompt": "A subclass overrides cost() to return twice super().cost() plus 3. If the base method returns 26, what does the subclass return?",
+    "choices": [
+      "55",
+      "52",
+      "29",
+      "81"
+    ],
+    "answer": "55",
+    "category": "OOP",
+    "difficulty": "Hard",
+    "hint": "Evaluate the inherited method first."
+  },
+  {
+    "prompt": "What is the decimal value of binary 111010?",
+    "choices": [
+      "57",
+      "59",
+      "58",
+      "60"
+    ],
+    "answer": "58",
+    "category": "Computer Engineering",
+    "difficulty": "Hard",
+    "hint": "Sum the powers of two at set bits."
+  },
+  {
+    "prompt": "An uncompressed file of 208 MB is reduced by 75%. What is its new size in MB?",
+    "choices": [
+      "156",
+      "208",
+      "104",
+      "52"
+    ],
+    "answer": "52",
+    "category": "Technology",
+    "difficulty": "Hard",
+    "hint": "A quarter of the original remains."
+  },
+  {
+    "prompt": "What is the value of [x*x for x in range(27)][-1]?",
+    "choices": [
+      "677",
+      "729",
+      "26",
+      "676"
+    ],
+    "answer": "676",
+    "category": "Python",
+    "difficulty": "Hard",
+    "hint": "The last element uses the largest value in range."
+  },
+  {
+    "prompt": "A subclass overrides cost() to return twice super().cost() plus 3. If the base method returns 27, what does the subclass return?",
+    "choices": [
+      "57",
+      "30",
+      "54",
+      "84"
+    ],
+    "answer": "57",
+    "category": "OOP",
+    "difficulty": "Hard",
+    "hint": "Evaluate the inherited method first."
+  },
+  {
+    "prompt": "What is the decimal value of binary 111011?",
+    "choices": [
+      "61",
+      "58",
+      "59",
+      "60"
+    ],
+    "answer": "59",
+    "category": "Computer Engineering",
+    "difficulty": "Hard",
+    "hint": "Sum the powers of two at set bits."
+  },
+  {
+    "prompt": "An uncompressed file of 216 MB is reduced by 75%. What is its new size in MB?",
+    "choices": [
+      "108",
+      "216",
+      "162",
+      "54"
+    ],
+    "answer": "54",
+    "category": "Technology",
+    "difficulty": "Hard",
+    "hint": "A quarter of the original remains."
+  },
+  {
+    "prompt": "What is the value of [x*x for x in range(28)][-1]?",
+    "choices": [
+      "784",
+      "729",
+      "27",
+      "730"
+    ],
+    "answer": "729",
+    "category": "Python",
+    "difficulty": "Hard",
+    "hint": "The last element uses the largest value in range."
+  },
+  {
+    "prompt": "A subclass overrides cost() to return twice super().cost() plus 3. If the base method returns 28, what does the subclass return?",
+    "choices": [
+      "31",
+      "56",
+      "87",
+      "59"
+    ],
+    "answer": "59",
+    "category": "OOP",
+    "difficulty": "Hard",
+    "hint": "Evaluate the inherited method first."
+  },
+  {
+    "prompt": "What is the decimal value of binary 111100?",
+    "choices": [
+      "60",
+      "62",
+      "59",
+      "61"
+    ],
+    "answer": "60",
+    "category": "Computer Engineering",
+    "difficulty": "Hard",
+    "hint": "Sum the powers of two at set bits."
+  },
+  {
+    "prompt": "An uncompressed file of 224 MB is reduced by 75%. What is its new size in MB?",
+    "choices": [
+      "168",
+      "112",
+      "56",
+      "224"
+    ],
+    "answer": "56",
+    "category": "Technology",
+    "difficulty": "Hard",
+    "hint": "A quarter of the original remains."
+  },
+  {
+    "prompt": "What is the value of [x*x for x in range(29)][-1]?",
+    "choices": [
+      "841",
+      "28",
+      "784",
+      "785"
+    ],
+    "answer": "784",
+    "category": "Python",
+    "difficulty": "Hard",
+    "hint": "The last element uses the largest value in range."
+  },
+  {
+    "prompt": "A subclass overrides cost() to return twice super().cost() plus 3. If the base method returns 29, what does the subclass return?",
+    "choices": [
+      "90",
+      "61",
+      "32",
+      "58"
+    ],
+    "answer": "61",
+    "category": "OOP",
+    "difficulty": "Hard",
+    "hint": "Evaluate the inherited method first."
+  },
+  {
+    "prompt": "What is the decimal value of binary 111101?",
+    "choices": [
+      "61",
+      "63",
+      "60",
+      "62"
+    ],
+    "answer": "61",
+    "category": "Computer Engineering",
+    "difficulty": "Hard",
+    "hint": "Sum the powers of two at set bits."
+  },
+  {
+    "prompt": "An uncompressed file of 232 MB is reduced by 75%. What is its new size in MB?",
+    "choices": [
+      "116",
+      "58",
+      "174",
+      "232"
+    ],
+    "answer": "58",
+    "category": "Technology",
+    "difficulty": "Hard",
+    "hint": "A quarter of the original remains."
+  },
+  {
+    "prompt": "What is the value of [x*x for x in range(30)][-1]?",
+    "choices": [
+      "842",
+      "29",
+      "900",
+      "841"
+    ],
+    "answer": "841",
+    "category": "Python",
+    "difficulty": "Hard",
+    "hint": "The last element uses the largest value in range."
+  },
+  {
+    "prompt": "A subclass overrides cost() to return twice super().cost() plus 3. If the base method returns 30, what does the subclass return?",
+    "choices": [
+      "60",
+      "93",
+      "63",
+      "33"
+    ],
+    "answer": "63",
+    "category": "OOP",
+    "difficulty": "Hard",
+    "hint": "Evaluate the inherited method first."
+  },
+  {
+    "prompt": "What is the decimal value of binary 111110?",
+    "choices": [
+      "64",
+      "61",
+      "63",
+      "62"
+    ],
+    "answer": "62",
+    "category": "Computer Engineering",
+    "difficulty": "Hard",
+    "hint": "Sum the powers of two at set bits."
+  },
+  {
+    "prompt": "An uncompressed file of 240 MB is reduced by 75%. What is its new size in MB?",
+    "choices": [
+      "60",
+      "180",
+      "120",
+      "240"
+    ],
+    "answer": "60",
+    "category": "Technology",
+    "difficulty": "Hard",
+    "hint": "A quarter of the original remains."
+  },
+  {
+    "prompt": "What is the value of [x*x for x in range(31)][-1]?",
+    "choices": [
+      "901",
+      "30",
+      "900",
+      "961"
+    ],
+    "answer": "900",
+    "category": "Python",
+    "difficulty": "Hard",
+    "hint": "The last element uses the largest value in range."
+  },
+  {
+    "prompt": "A subclass overrides cost() to return twice super().cost() plus 3. If the base method returns 31, what does the subclass return?",
+    "choices": [
+      "62",
+      "96",
+      "65",
+      "34"
+    ],
+    "answer": "65",
+    "category": "OOP",
+    "difficulty": "Hard",
+    "hint": "Evaluate the inherited method first."
+  },
+  {
+    "prompt": "What is the decimal value of binary 111111?",
+    "choices": [
+      "64",
+      "62",
+      "65",
+      "63"
+    ],
+    "answer": "63",
+    "category": "Computer Engineering",
+    "difficulty": "Hard",
+    "hint": "Sum the powers of two at set bits."
+  },
+  {
+    "prompt": "An uncompressed file of 248 MB is reduced by 75%. What is its new size in MB?",
+    "choices": [
+      "248",
+      "186",
+      "62",
+      "124"
+    ],
+    "answer": "62",
+    "category": "Technology",
+    "difficulty": "Hard",
+    "hint": "A quarter of the original remains."
+  },
+  {
+    "prompt": "What is the value of [x*x for x in range(32)][-1]?",
+    "choices": [
+      "1024",
+      "31",
+      "962",
+      "961"
+    ],
+    "answer": "961",
+    "category": "Python",
+    "difficulty": "Hard",
+    "hint": "The last element uses the largest value in range."
+  },
+  {
+    "prompt": "A subclass overrides cost() to return twice super().cost() plus 3. If the base method returns 32, what does the subclass return?",
+    "choices": [
+      "99",
+      "64",
+      "67",
+      "35"
+    ],
+    "answer": "67",
+    "category": "OOP",
+    "difficulty": "Hard",
+    "hint": "Evaluate the inherited method first."
+  },
+  {
+    "prompt": "What is the decimal value of binary 1000000?",
+    "choices": [
+      "63",
+      "64",
+      "65",
+      "66"
+    ],
+    "answer": "64",
+    "category": "Computer Engineering",
+    "difficulty": "Hard",
+    "hint": "Sum the powers of two at set bits."
+  },
+  {
+    "prompt": "An uncompressed file of 256 MB is reduced by 75%. What is its new size in MB?",
+    "choices": [
+      "192",
+      "64",
+      "256",
+      "128"
+    ],
+    "answer": "64",
+    "category": "Technology",
+    "difficulty": "Hard",
+    "hint": "A quarter of the original remains."
+  }
+]
